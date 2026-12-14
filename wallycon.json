@@ -8,13 +8,14 @@
 	},
 	{
 		"name": "Minimal 38",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1491947153227-33d59da6c448?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTQ5&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/6HHrN7Q/photo-1491947153227-33d59da6c448.jpg",
-		"collections": "Featured,Minimalist"
+		"thumbnail": "https://images.unsplash.com/photo-1491947153227-33d59da6c448?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTQ5&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist",
+		"dimensions": "1440x3120"
 	},
 	{
-		"name": "3d Flower",
+		"name": "3D Flower",
 		"author": "",
 		"url": "https://i.imgur.com/8DZkFq9.jpg",
 		"thumbnail": "https://i.imgur.com/8DZkFq9h.jpg",
@@ -24,7 +25,7 @@
 		"name": "Jin",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/1uQEiZA.png",
-		"thumbnail": "https://i.imgur.com/1uQEiZAh.png",
+		"thumbnail": "https://i.imgur.com/1uQEiZAh.jpg",
 		"collections": "Aesthetic, Backdrops"
 	},
 	{
@@ -36,34 +37,37 @@
 	},
 	{
 		"name": "Minimal 9",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1482977036925-e8fcaa643657?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjI2NDQ5&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/grZsQ7h/photo-1482977036925-e8fcaa643657.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1482977036925-e8fcaa643657?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjI2NDQ5&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
 		"name": "Hello Mr. Strange",
 		"author": "",
 		"url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/ec89278a-40ca-48b4-970f-e1daf6ea23cc/dd871tj-1fbff8ad-0368-4a7f-8c2f-85a6385597c9.jpg/v1/fill/w_900,h_1437,q_75,strp/gangsthanos__by_adagadegelo_dd871tj-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTQzNyIsInBhdGgiOiJcL2ZcL2VjODkyNzhhLTQwY2EtNDhiNC05NzBmLWUxZGFmNmVhMjNjY1wvZGQ4NzF0ai0xZmJmZjhhZC0wMzY4LTRhN2YtOGMyZi04NWE2Mzg1NTk3YzkuanBnIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.Mn7FhjE7o3FmLLMgFQwtQSfYmr-qdlGZJuQ3A9ueyUM",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/ec89278a-40ca-48b4-970f-e1daf6ea23cc/dd871tj-1fbff8ad-0368-4a7f-8c2f-85a6385597c9.jpg/v1/fill/w_900,h_1437,q_75,strp/gangsthanos__by_adagadegelo_dd871tj-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTQzNyIsInBhdGgiOiJcL2ZcL2VjODkyNzhhLTQwY2EtNDhiNC05NzBmLWUxZGFmNmVhMjNjY1wvZGQ4NzF0ai0xZmJmZjhhZC0wMzY4LTRhN2YtOGMyZi04NWE2Mzg1NTk3YzkuanBnIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.Mn7FhjE7o3FmLLMgFQwtQSfYmr-qdlGZJuQ3A9ueyUM",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Landscape 5",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1499988921418-b7df40ff03f9?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGxhbmRzY2FwZXx8fHx8fDE2NTk2MjI4OTU&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/MfspR2q/photo-1499988921418-b7df40ff03f9.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1499988921418-b7df40ff03f9?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGxhbmRzY2FwZXx8fHx8fDE2NTk2MjI4OTU&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Landscapes"
 	},
 	{
 		"name": "Abstract 19",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/2.png",
-		"thumbnail": "https://i.ibb.co/L9mHXdw/2.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/2.png",
 		"collections": "Abstract"
 	},
 	{
 		"name": "Enjoy Little Things",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/4swrqzX.png",
-		"thumbnail": "https://i.imgur.com/4swrqzXh.png",
+		"thumbnail": "https://i.imgur.com/4swrqzXh.jpg",
 		"collections": "Backdrops, Aesthetic, Black"
 	},
 	{
@@ -77,15 +81,15 @@
 		"name": "Caps",
 		"author": "",
 		"url": "https://lh3.googleusercontent.com/-MH3AYX5Fkxs/YkDLcpz3U6I/AAAAAAAAAUg/ttxxFuU-bmsWsJ7Ovva_n5RWY6ehtYB6gCNcBGAsYHQ/s1600/1648413548444099-4.png",
-		"thumbnail": "",
+		"thumbnail": "https://lh3.googleusercontent.com/-MH3AYX5Fkxs/YkDLcpz3U6I/AAAAAAAAAUg/ttxxFuU-bmsWsJ7Ovva_n5RWY6ehtYB6gCNcBGAsYHQ/s1600/1648413548444099-4.png",
 		"collections": "Aesthetic"
 	},
 	{
 		"name": "Scarlett",
 		"author": "",
 		"url": "https://64.media.tumblr.com/729cd3716ccec38111c135db5c2669e7/tumblr_p3hbk4ue4h1uamz4jo8_1280.png",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://64.media.tumblr.com/729cd3716ccec38111c135db5c2669e7/tumblr_p3hbk4ue4h1uamz4jo8_1280.png",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Stack of Leaves",
@@ -109,7 +113,7 @@
 		"collections": "Anime"
 	},
 	{
-		"name": "Hazy clouds",
+		"name": "Hazy Clouds",
 		"author": "",
 		"url": "https://i.imgur.com/2N1CDeK.jpg",
 		"thumbnail": "https://i.imgur.com/2N1CDeKh.jpg",
@@ -119,17 +123,17 @@
 		"name": "Boom",
 		"author": "Jared Hair",
 		"url": "https://i.imgur.com/jtWAmWE.png",
-		"thumbnail": "https://i.imgur.com/jtWAmWEh.png",
-		"collections": "Aesthetic,Backdrops,Abstract,Pastel"
+		"thumbnail": "https://i.imgur.com/jtWAmWEh.jpg",
+		"collections": "Aesthetic, Backdrops, Abstract, Pastel"
 	},
 	{
 		"name": "Minimal Pink",
 		"author": "someone",
 		"url": "https://images.unsplash.com/photo-1644313141721-dbc12d922e60?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=3774&q=80",
-		"thumbnail": "https://i.ibb.co/0Q3f6Lv/photo-1644313141721-dbc12d922e60.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1644313141721-dbc12d922e60?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=3774&q=80",
+		"collections": "Landscapes, 3D Renders",
 		"dimensions": "1280x720",
-		"copyright": "Free (do whatever you want)",
-		"collections": "Landscapes,3D Renders"
+		"copyright": "Free (do whatever you want)"
 	},
 	{
 		"name": "Minimal Shore",
@@ -143,17 +147,17 @@
 		"author": "",
 		"url": "https://i.imgur.com/jJJkd9t.jpg",
 		"thumbnail": "https://i.imgur.com/jJJkd9th.jpg",
-		"collections": "Landscapes,Featured"
+		"collections": "Landscapes, Featured"
 	},
 	{
 		"name": "Dragon Sculpt",
 		"author": "Olya Kobruseva",
 		"url": "https://images.pexels.com/photos/5275014/pexels-photo-5275014.jpeg",
-		"thumbnail": "https://i.ibb.co/FYnxKyf/pexels-photo-5275014.jpg",
+		"thumbnail": "https://images.pexels.com/photos/5275014/pexels-photo-5275014.jpeg",
 		"collections": "Monuments"
 	},
 	{
-		"name": "Astro in Triangle",
+		"name": "Astronaut in Triangle",
 		"author": "Dzmitry Tselabionak",
 		"url": "https://i.imgur.com/3mPXPH6.jpg",
 		"thumbnail": "https://i.imgur.com/3mPXPH6h.jpg",
@@ -163,25 +167,25 @@
 		"name": "Loser",
 		"author": "",
 		"url": "https://i.pinimg.com/originals/6b/18/5c/6b185cad82c61b829f2b19ddf8619223.jpg",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://i.pinimg.com/originals/6b/18/5c/6b185cad82c61b829f2b19ddf8619223.jpg",
+		"collections": "Marvel, People"
 	},
 	{
-		"name": "Jack Skelington Vinyl Figure",
+		"name": "Jack Skellington Figure",
 		"author": "Toni Cuenca",
 		"url": "https://i.imgur.com/ucomH0C.jpg",
-		"thumbnail": "https://i.imgur.com/ucomH0C.jpg",
+		"thumbnail": "https://i.imgur.com/ucomH0Ch.jpg",
 		"collections": "Black, Aesthetic"
 	},
 	{
 		"name": "Love",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/DvvOmAS.png",
-		"thumbnail": "https://i.imgur.com/DvvOmASh.png",
+		"thumbnail": "https://i.imgur.com/DvvOmASh.jpg",
 		"collections": "Aesthetic, Backdrops"
 	},
 	{
-		"name": "I don't care",
+		"name": "I Don't Care",
 		"author": "clairr",
 		"url": "https://i.imgur.com/F3MvDWQ.jpg",
 		"thumbnail": "https://i.imgur.com/F3MvDWQh.jpg",
@@ -191,18 +195,18 @@
 		"name": "Say Cheese",
 		"author": "",
 		"url": "https://i.pinimg.com/originals/9a/92/71/9a9271c9fcc8f012323ed52474229596.jpg",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://i.pinimg.com/originals/9a/92/71/9a9271c9fcc8f012323ed52474229596.jpg",
+		"collections": "Marvel, People"
 	},
 	{
-		"name": "Gwagon Explorer",
+		"name": "G-Wagon Explorer",
 		"author": "",
 		"url": "https://i.imgur.com/T6ExdeU.jpg",
 		"thumbnail": "https://i.imgur.com/T6ExdeUh.jpg",
 		"collections": "Vehicle"
 	},
 	{
-		"name": "Black texture",
+		"name": "Black Texture",
 		"author": "",
 		"url": "https://images.pexels.com/photos/2425232/pexels-photo-2425232.jpeg",
 		"thumbnail": "https://images.pexels.com/photos/2425232/pexels-photo-2425232.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
@@ -219,8 +223,8 @@
 		"name": "Ka-Boom",
 		"author": "Jared Hair",
 		"url": "https://i.imgur.com/2DO7I8E.png",
-		"thumbnail": "https://i.imgur.com/2DO7I8Eh.png",
-		"collections": "Aesthetic,Backdrops,Abstract,Pastel"
+		"thumbnail": "https://i.imgur.com/2DO7I8Eh.jpg",
+		"collections": "Aesthetic, Backdrops, Abstract, Pastel"
 	},
 	{
 		"name": "Sandy Desert",
@@ -237,14 +241,14 @@
 		"collections": "Landscapes"
 	},
 	{
-		"name": "Setting clouds",
+		"name": "Setting Clouds",
 		"author": "",
 		"url": "https://i.imgur.com/W03mFJA.jpg",
 		"thumbnail": "https://i.imgur.com/W03mFJAh.jpg",
 		"collections": "Skies"
 	},
 	{
-		"name": "POP Abstract",
+		"name": "Pop Abstract",
 		"author": "",
 		"url": "https://i.imgur.com/cjBEM8f.jpg",
 		"thumbnail": "https://i.imgur.com/cjBEM8fh.jpg",
@@ -273,15 +277,16 @@
 	},
 	{
 		"name": "Abstract 12",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/Floating-1-1.png",
-		"thumbnail": "https://i.ibb.co/bW2f3G3/Floating-1-1.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/Floating-1-1.png",
 		"collections": "Abstract"
 	},
 	{
-		"name": "Cute boy peek",
+		"name": "Cute Boy Peek",
 		"author": "",
 		"url": "https://i.imgur.com/bobBVxI.png",
-		"thumbnail": "https://i.imgur.com/bobBVxIh.png",
+		"thumbnail": "https://i.imgur.com/bobBVxIh.jpg",
 		"collections": "Backdrops"
 	},
 	{
@@ -292,7 +297,7 @@
 		"collections": "Aesthetic"
 	},
 	{
-		"name": "Sunset view",
+		"name": "Sunset View",
 		"author": "Wolfgang hasselmann",
 		"url": "https://i.imgur.com/OMHRJWs.jpg",
 		"thumbnail": "https://i.imgur.com/OMHRJWsh.jpg",
@@ -313,28 +318,28 @@
 		"collections": "1:1, Black"
 	},
 	{
-		"name": "Black and Brown Leather Surface",
+		"name": "Leather Surface",
 		"author": "Luca Nardone",
 		"url": "https://i.imgur.com/0ScWoHj.jpg",
 		"thumbnail": "https://i.imgur.com/0ScWoHjh.jpg",
 		"collections": "Black, Aesthetic"
 	},
 	{
-		"name": "Head of the GT",
+		"name": "Continental GT Headlight",
 		"author": "Rohan",
 		"url": "https://i.imgur.com/MVqnPI3.jpg",
-		"thumbnail": "https://i.imgur.com/MVqnPI3.jpg",
+		"thumbnail": "https://i.imgur.com/MVqnPI3h.jpg",
 		"collections": "Vehicle"
 	},
 	{
-		"name": "You can do it",
+		"name": "You Can Do It",
 		"author": "",
 		"url": "https://i.imgur.com/ymlxJis.jpg",
 		"thumbnail": "https://i.imgur.com/ymlxJish.jpg",
 		"collections": "Quotes"
 	},
 	{
-		"name": "SIMPLIFY",
+		"name": "Simplify",
 		"author": "brunamiranda_review",
 		"url": "https://i.imgur.com/nscU1vz.jpg",
 		"thumbnail": "https://i.imgur.com/nscU1vzh.jpg",
@@ -342,35 +347,36 @@
 	},
 	{
 		"name": "Abstract 1",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/Floating-2-1.png",
-		"thumbnail": "https://i.ibb.co/HxwJ5Rx/Floating-2-1.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/Floating-2-1.png",
 		"collections": "Abstract"
 	},
 	{
 		"name": "Skeleton",
 		"author": "someone",
 		"url": "https://images.unsplash.com/photo-1644600854176-17d52cbe4bff?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1964&q=80",
-		"thumbnail": "https://i.ibb.co/B4BQXrn/photo-1644600854176-17d52cbe4bff.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1644600854176-17d52cbe4bff?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1964&q=80",
+		"collections": "3D Renders, People",
 		"dimensions": "31280x720",
-		"copyright": "Free (do whatever you want)",
-		"collections": "3D Renders,People"
+		"copyright": "Free (do whatever you want)"
 	},
 	{
 		"name": "Mountain Range",
 		"author": "eberhard grossgasteiger",
 		"url": "https://images.pexels.com/photos/1670187/pexels-photo-1670187.jpeg",
-		"thumbnail": "https://i.ibb.co/nsHH68X/pexels-photo-1670187.jpg",
+		"thumbnail": "https://images.pexels.com/photos/1670187/pexels-photo-1670187.jpeg",
 		"collections": "Landscapes"
 	},
 	{
-		"name": "GT Exhaust",
+		"name": "Continental GT Exhaust",
 		"author": "Rohan",
 		"url": "https://i.imgur.com/XJwvkmg.jpg",
-		"thumbnail": "https://i.imgur.com/XJwvkmg.jpg",
+		"thumbnail": "https://i.imgur.com/XJwvkmgh.jpg",
 		"collections": "Vehicle"
 	},
 	{
-		"name": "Body of water",
+		"name": "Body of Water",
 		"author": "",
 		"url": "https://images.pexels.com/photos/2203132/pexels-photo-2203132.jpeg",
 		"thumbnail": "https://images.pexels.com/photos/2203132/pexels-photo-2203132.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
@@ -379,12 +385,12 @@
 	{
 		"name": "Don't",
 		"author": "",
-		"url": "hhttps://i.imgur.com/LoTBkai.jpg",
+		"url": "https://i.imgur.com/LoTBkai.jpg",
 		"thumbnail": "https://i.imgur.com/LoTBkaih.jpg",
 		"collections": "Quotes"
 	},
 	{
-		"name": "Two Silver Chess Pieces on White Surface",
+		"name": "Silver Chess Pieces",
 		"author": "Sebastian Voortman",
 		"url": "https://i.imgur.com/Ke1TzrU.jpg",
 		"thumbnail": "https://i.imgur.com/Ke1TzrUh.jpg",
@@ -405,7 +411,7 @@
 		"collections": "3D Renders, Backdrops"
 	},
 	{
-		"name": "SUS",
+		"name": "Sus",
 		"author": "",
 		"url": "https://i.imgur.com/RJ73TdQ.jpg",
 		"thumbnail": "https://i.imgur.com/RJ73TdQh.jpg",
@@ -419,21 +425,21 @@
 		"collections": "Beach, Landscapes"
 	},
 	{
-		"name": "Mr.Bean",
+		"name": "Mr. Bean",
 		"author": "",
 		"url": "https://i.imgur.com/Mnvw3wb.jpg",
 		"thumbnail": "https://i.imgur.com/Mnvw3wbh.jpg",
 		"collections": "Aesthetic"
 	},
 	{
-		"name": "Tree in middle of river",
+		"name": "Tree in the River",
 		"author": "",
 		"url": "https://i.imgur.com/vOXSgaD.jpg",
 		"thumbnail": "https://i.imgur.com/vOXSgaDh.jpg",
 		"collections": "Nature"
 	},
 	{
-		"name": "Bone Fire",
+		"name": "Bonfire",
 		"author": "Benjamin DeYoung",
 		"url": "https://i.imgur.com/36m2EPw.jpg",
 		"thumbnail": "https://i.imgur.com/36m2EPwh.jpg",
@@ -443,7 +449,7 @@
 		"name": "Pastel 5",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/SFKrmWV.png",
-		"thumbnail": "https://i.imgur.com/SFKrmWVh.png",
+		"thumbnail": "https://i.imgur.com/SFKrmWVh.jpg",
 		"collections": "Pastel, Aesthetic"
 	},
 	{
@@ -454,10 +460,10 @@
 		"collections": "Backdrops"
 	},
 	{
-		"name": "E=mc^2",
+		"name": "E=mc²",
 		"author": "",
 		"url": "https://i.pinimg.com/originals/b9/77/73/b9777348275e4598a467602827bb199c.jpg",
-		"thumbnail": "",
+		"thumbnail": "https://i.pinimg.com/originals/b9/77/73/b9777348275e4598a467602827bb199c.jpg",
 		"collections": "Aesthetic"
 	},
 	{
@@ -475,32 +481,32 @@
 		"collections": "Backdrops"
 	},
 	{
-		"name": "Appo",
+		"name": "Apple",
 		"author": "",
 		"url": "https://i.imgur.com/6y7oJlM.jpg",
-		"thumbnail": "https://i.imgur.com/6y7oJlM.jpg",
+		"thumbnail": "https://i.imgur.com/6y7oJlMh.jpg",
 		"collections": "Backdrops"
 	},
 	{
 		"name": "Pastel 9",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/nIH0zky.png",
-		"thumbnail": "https://i.imgur.com/nIH0zkyh.png",
+		"thumbnail": "https://i.imgur.com/nIH0zkyh.jpg",
 		"collections": "Pastel, Aesthetic"
 	},
 	{
-		"name": "I'm best",
+		"name": "I'm Best",
 		"author": "",
 		"url": "https://i.imgur.com/wTQgGeF.jpg",
 		"thumbnail": "https://i.imgur.com/wTQgGeFh.jpg",
 		"collections": "Quotes"
 	},
 	{
-		"name": "Cartoon POP art 2",
+		"name": "Cartoon Pop Art",
 		"author": "Jared Hair",
 		"url": "https://i.imgur.com/vLJPXrP.jpg",
 		"thumbnail": "https://i.imgur.com/vLJPXrPh.jpg",
-		"collections": "Aesthetic,Backdrops,Abstract,Pastel"
+		"collections": "Aesthetic, Backdrops, Abstract, Pastel"
 	},
 	{
 		"name": "Parrot",
@@ -510,24 +516,24 @@
 		"collections": "Animals"
 	},
 	{
-		"name": "Let's get crazy",
+		"name": "Let's Get Crazy",
 		"author": "",
 		"url": "https://i.imgur.com/TAleIV7.jpg",
 		"thumbnail": "https://i.imgur.com/TAleIV7h.jpg",
 		"collections": "Backdrops"
 	},
 	{
-		"name": "IronMan",
+		"name": "Iron Man",
 		"author": "",
 		"url": "https://64.media.tumblr.com/e1d4a9ad41e09b29361aad80e24b81a7/tumblr_p3hbk4ue4h1uamz4jo2_1280.png",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://64.media.tumblr.com/e1d4a9ad41e09b29361aad80e24b81a7/tumblr_p3hbk4ue4h1uamz4jo2_1280.png",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Lazy",
 		"author": "",
 		"url": "https://i.imgur.com/3p00bKh.png",
-		"thumbnail": "https://i.imgur.com/3p00bKhh.png",
+		"thumbnail": "https://i.imgur.com/3p00bKhh.jpg",
 		"collections": "Backdrops"
 	},
 	{
@@ -538,10 +544,10 @@
 		"collections": "Skies"
 	},
 	{
-		"name": "Fluido wallpaper",
+		"name": "Fluid",
 		"author": "",
 		"url": "https://i.imgur.com/fjcd2iF.jpg",
-		"thumbnail": "https://i.imgur.com/fjcd2iF.jpg",
+		"thumbnail": "https://i.imgur.com/fjcd2iFh.jpg",
 		"collections": "Aesthetic"
 	},
 	{
@@ -549,8 +555,8 @@
 		"author": "someone",
 		"url": "https://i.postimg.cc/HnswN841/undefined-Imgur.png",
 		"thumbnail": "https://i.postimg.cc/HnswN841/undefined-Imgur.png",
-		"copyright": "Free (do whatever you want)",
-		"collections": "Landscapes"
+		"collections": "Landscapes",
+		"copyright": "Free (do whatever you want)"
 	},
 	{
 		"name": "Autumn Nightlife",
@@ -561,22 +567,23 @@
 	},
 	{
 		"name": "Landscape 6",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1524799526615-766a9833dec0?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGxhbmRzY2FwZXx8fHx8fDE2NTk2MjMxNzg&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/hDRHV36/photo-1524799526615-766a9833dec0.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1524799526615-766a9833dec0?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGxhbmRzY2FwZXx8fHx8fDE2NTk2MjMxNzg&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Landscapes"
 	},
 	{
 		"name": "Beach",
 		"author": "Oliver Sjöström",
 		"url": "https://images.pexels.com/photos/1078983/pexels-photo-1078983.jpeg",
-		"thumbnail": "https://i.ibb.co/R3mxG5h/pexels-photo-1078983.jpg",
+		"thumbnail": "https://images.pexels.com/photos/1078983/pexels-photo-1078983.jpeg",
 		"collections": "Beach, Landscapes"
 	},
 	{
 		"name": "Yum",
 		"author": "",
 		"url": "https://i.imgur.com/KFyiqiD.png",
-		"thumbnail": "https://i.imgur.com/KFyiqiDh.png",
+		"thumbnail": "https://i.imgur.com/KFyiqiDh.jpg",
 		"collections": "Backdrops"
 	},
 	{
@@ -595,12 +602,13 @@
 	},
 	{
 		"name": "Minimal 8",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1531736275454-adc48d079ce9?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjI2NDQ3&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/CJdxH3z/photo-1531736275454-adc48d079ce9.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1531736275454-adc48d079ce9?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjI2NDQ3&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
-		"name": "Naruto e Hinata",
+		"name": "Naruto and Hinata 2",
 		"author": "",
 		"url": "https://i.pinimg.com/originals/f7/3b/ff/f73bff9abd87804335cdf36114e22473.jpg",
 		"thumbnail": "https://i.imgur.com/wsMgLhsh.jpg",
@@ -614,7 +622,7 @@
 		"collections": "Anime"
 	},
 	{
-		"name": "Sky above the leaf",
+		"name": "Sky Above the Leaf",
 		"author": "Jayesh Pathak",
 		"url": "https://i.imgur.com/xCmEB4z.jpg",
 		"thumbnail": "https://i.imgur.com/xCmEB4zh.jpg",
@@ -624,31 +632,32 @@
 		"name": "Scratched Wall",
 		"author": "",
 		"url": "https://i.imgur.com/YQJBXKE.jpg",
-		"thumbnail": "https://i.imgur.com/YQJBXKE.jpg",
+		"thumbnail": "https://i.imgur.com/YQJBXKEh.jpg",
 		"collections": "Texture"
 	},
 	{
 		"name": "Abstract 10",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/PiecesOfG-5.jpg",
-		"thumbnail": "https://i.ibb.co/BsNtyB0/Pieces-Of-G-5.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/PiecesOfG-5.jpg",
 		"collections": "Abstract"
 	},
 	{
 		"name": "Yo",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/0Ti4g2Y.png",
-		"thumbnail": "https://i.imgur.com/0Ti4g2Yh.png",
+		"thumbnail": "https://i.imgur.com/0Ti4g2Yh.jpg",
 		"collections": "Aesthetic, Backdrops"
 	},
 	{
-		"name": "Apple wall",
+		"name": "Apple Wall",
 		"author": "",
 		"url": "https://i.imgur.com/cvZCysL.jpg",
 		"thumbnail": "https://i.imgur.com/cvZCysLh.jpg",
 		"collections": "Backdrops"
 	},
 	{
-		"name": "Gate Way Of India",
+		"name": "Gateway of India",
 		"author": "Shalendra Kumar",
 		"url": "https://i.imgur.com/pDKOkgt.jpg",
 		"thumbnail": "https://i.imgur.com/pDKOkgth.jpg",
@@ -665,14 +674,14 @@
 		"name": "Night Aura",
 		"author": "Benjamin Suter",
 		"url": "https://images.pexels.com/photos/3617500/pexels-photo-3617500.jpeg",
-		"thumbnail": "https://i.ibb.co/SNm8pvt/pexels-photo-3617500.jpg",
+		"thumbnail": "https://images.pexels.com/photos/3617500/pexels-photo-3617500.jpeg",
 		"collections": "Landscapes"
 	},
 	{
-		"name": "Black Forest Continental",
+		"name": "Black Forest Continental GT",
 		"author": "Rohan",
 		"url": "https://i.imgur.com/H47OoIP.jpg",
-		"thumbnail": "https://i.imgur.com/H47OoIP.jpg",
+		"thumbnail": "https://i.imgur.com/H47OoIPh.jpg",
 		"collections": "Vehicle"
 	},
 	{
@@ -693,8 +702,8 @@
 		"name": "Miniature",
 		"author": "",
 		"url": "https://static.wixstatic.com/media/5dd4fd_d5231f2e982e4f41a19f1a21d45619e9~mv2.jpg/v1/fill/w_710,h_1498,al_c,q_90/5dd4fd_d5231f2e982e4f41a19f1a21d45619e9~mv2.webp",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://static.wixstatic.com/media/5dd4fd_d5231f2e982e4f41a19f1a21d45619e9~mv2.jpg/v1/fill/w_710,h_1498,al_c,q_90/5dd4fd_d5231f2e982e4f41a19f1a21d45619e9~mv2.webp",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Girl",
@@ -707,38 +716,38 @@
 		"name": "Pastel 10",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/Bx6MzOr.png",
-		"thumbnail": "https://i.imgur.com/Bx6MzOrh.png",
+		"thumbnail": "https://i.imgur.com/Bx6MzOrh.jpg",
 		"collections": "Pastel, Aesthetic"
 	},
 	{
-		"name": "Aqua Sky",
+		"name": "Palm Skies",
 		"author": "",
 		"url": "https://i.imgur.com/VGrjN8E.jpg",
 		"thumbnail": "https://i.imgur.com/VGrjN8Eh.jpg",
 		"collections": "Skies"
 	},
 	{
-		"name": "Get Shit done",
+		"name": "Get Sh*t Done",
 		"author": "",
 		"url": "https://i.imgur.com/uLLO4hZ.jpg",
 		"thumbnail": "https://i.imgur.com/uLLO4hZh.jpg",
 		"collections": "Quotes"
 	},
 	{
-		"name": "Red river Venus",
+		"name": "Red River on Venus",
 		"author": "someone",
 		"url": "https://i.postimg.cc/1XTN81yd/Red-river-of-Venus26358-rectangle.jpg",
 		"thumbnail": "https://i.postimg.cc/1XTN81yd/Red-river-of-Venus26358-rectangle.jpg",
+		"collections": "Landscapes",
 		"dimensions": "450x800",
-		"copyright": "Free (do whatever you want)",
-		"collections": "Landscapes"
+		"copyright": "Free (do whatever you want)"
 	},
 	{
-		"name": "Stylo",
+		"name": "Stylish",
 		"author": "Moein Shekarchi and Samare Sadeghi",
 		"url": "https://i.imgur.com/tL1I89m.jpg",
 		"thumbnail": "https://i.imgur.com/tL1I89mh.jpg",
-		"collections": "People,Aesthetic,Backdrops,Pastel"
+		"collections": "People, Aesthetic, Backdrops, Pastel"
 	},
 	{
 		"name": "SpongeBob",
@@ -755,7 +764,7 @@
 		"collections": "Beach"
 	},
 	{
-		"name": "Sunset view",
+		"name": "Sunset View 2",
 		"author": "",
 		"url": "https://i.imgur.com/pvDEyNI.jpg",
 		"thumbnail": "https://i.imgur.com/pvDEyNIh.jpg",
@@ -763,8 +772,9 @@
 	},
 	{
 		"name": "Minimal 5",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1487088678257-3a541e6e3922?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjIzNDI4&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/SKL2z9d/photo-1487088678257-3a541e6e3922.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1487088678257-3a541e6e3922?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjIzNDI4&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
@@ -775,7 +785,7 @@
 		"collections": "3D Renders, Backdrops"
 	},
 	{
-		"name": "Sucess",
+		"name": "Success",
 		"author": "",
 		"url": "https://i.imgur.com/DpRf3xa.jpg",
 		"thumbnail": "https://i.imgur.com/DpRf3xah.jpg",
@@ -785,11 +795,11 @@
 		"name": "Poster",
 		"author": "",
 		"url": "https://i.pinimg.com/originals/06/15/ed/0615ed79327106349a47d5d79dc7da28.jpg",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://i.pinimg.com/originals/06/15/ed/0615ed79327106349a47d5d79dc7da28.jpg",
+		"collections": "Marvel, People"
 	},
 	{
-		"name": "Don't stop",
+		"name": "Don't Stop",
 		"author": "",
 		"url": "https://i.imgur.com/acMyBlN.jpg",
 		"thumbnail": "https://i.imgur.com/acMyBlNh.jpg",
@@ -797,8 +807,9 @@
 	},
 	{
 		"name": "Abstract 14",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/10.png",
-		"thumbnail": "https://i.ibb.co/WxTNcd8/10.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/10.png",
 		"collections": "Abstract"
 	},
 	{
@@ -816,35 +827,36 @@
 		"collections": "Texture"
 	},
 	{
-		"name": "Side look of Black Continental",
+		"name": "Black Continental GT Side",
 		"author": "Rohan",
 		"url": "https://i.imgur.com/EyW90Fk.jpg",
-		"thumbnail": "https://i.imgur.com/EyW90Fk.jpg",
+		"thumbnail": "https://i.imgur.com/EyW90Fkh.jpg",
 		"collections": "Vehicle"
 	},
 	{
-		"name": "Sking Queen",
+		"name": "Skiing Queen",
 		"author": "Moein Shekarchi and Samare Sadeghi",
 		"url": "https://i.imgur.com/wxkDldc.jpg",
 		"thumbnail": "https://i.imgur.com/wxkDldch.jpg",
-		"collections": "People,Aesthetic,Backdrops,Pastel"
+		"collections": "People, Aesthetic, Backdrops, Pastel"
 	},
 	{
 		"name": "Minimal 41",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1634154369165-cadcd9af7100?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTM0&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/ZX2cw6s/photo-1634154369165-cadcd9af7100.jpg",
-		"collections": "Featured,Minimalist, Black"
+		"thumbnail": "https://images.unsplash.com/photo-1634154369165-cadcd9af7100?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTM0&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist, Black",
+		"dimensions": "1440x3120"
 	},
 	{
-		"name": "No way home ",
+		"name": "No Way Home",
 		"author": "",
 		"url": "https://64.media.tumblr.com/c6fa6824505fd36671780ababa3cd124/2e31a68bac6f4c8e-5b/s2048x3072/78cf41e5a73f7deb952c7ad01c2a5d3622abe69b.jpg",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://64.media.tumblr.com/c6fa6824505fd36671780ababa3cd124/2e31a68bac6f4c8e-5b/s2048x3072/78cf41e5a73f7deb952c7ad01c2a5d3622abe69b.jpg",
+		"collections": "Marvel, People"
 	},
 	{
-		"name": "Wall painting",
+		"name": "Wall Painting",
 		"author": "",
 		"url": "https://i.imgur.com/omccWlL.jpg",
 		"thumbnail": "https://i.imgur.com/omccWlLh.jpg",
@@ -852,15 +864,16 @@
 	},
 	{
 		"name": "Landscape 3",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1554147090-e1221a04a025?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2400&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGxhbmRzY2FwZXx8fHx8fDE2NTk2MjI3MDg&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/PgbrX3M/photo-1554147090-e1221a04a025.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1554147090-e1221a04a025?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2400&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGxhbmRzY2FwZXx8fHx8fDE2NTk2MjI3MDg&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Landscapes"
 	},
 	{
 		"name": "Pastel 7",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/5nXeIqJ.png",
-		"thumbnail": "https://i.imgur.com/5nXeIqJh.png",
+		"thumbnail": "https://i.imgur.com/5nXeIqJh.jpg",
 		"collections": "Pastel, Aesthetic"
 	},
 	{
@@ -871,7 +884,7 @@
 		"collections": "Anime"
 	},
 	{
-		"name": "Thor and thunder",
+		"name": "Thor and Thunder",
 		"author": "",
 		"url": "https://i.imgur.com/ebAKImr.jpg",
 		"thumbnail": "https://i.imgur.com/ebAKImrh.jpg",
@@ -892,28 +905,29 @@
 		"collections": "Nature"
 	},
 	{
-		"name": "Enthu Guy",
+		"name": "Enthusiastic Guy",
 		"author": "Moein Shekarchi and Samare Sadeghi",
 		"url": "https://i.imgur.com/exHVVsW.jpg",
 		"thumbnail": "https://i.imgur.com/exHVVsWh.jpg",
-		"collections": "People,Aesthetic,Backdrops,Pastel"
+		"collections": "People, Aesthetic, Backdrops, Pastel"
 	},
 	{
 		"name": "Monument 1",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1653671914733-67f33e7938ae?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4680&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1vbnVtZW50c3x8fHx8fDE2NTk4MDM1NDQ&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/0GrLtJG/photo-1653671914733-67f33e7938ae.jpg",
-		"collections": "Monuments"
+		"thumbnail": "https://images.unsplash.com/photo-1653671914733-67f33e7938ae?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4680&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1vbnVtZW50c3x8fHx8fDE2NTk4MDM1NDQ&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
+		"collections": "Monuments",
+		"dimensions": "1440x3120"
 	},
 	{
 		"name": "Pikka",
 		"author": "",
 		"url": "https://i.imgur.com/jkTD4T9.jpg",
 		"thumbnail": "https://i.imgur.com/jkTD4T9h.jpg",
-		"collections": "Marvel,People"
+		"collections": "Marvel, People"
 	},
 	{
-		"name": "CLean sky with boat",
+		"name": "Clean Sky with Boat",
 		"author": "",
 		"url": "https://i.imgur.com/GXq5O5a.jpg",
 		"thumbnail": "https://i.imgur.com/GXq5O5ah.jpg",
@@ -934,10 +948,10 @@
 		"collections": "Anime"
 	},
 	{
-		"name": "View of mountains",
+		"name": "View of Mountains",
 		"author": "Atahan Demir",
 		"url": "https://images.pexels.com/photos/10920818/pexels-photo-10920818.jpeg",
-		"thumbnail": "https://i.ibb.co/P4jG8N5/pexels-photo-10920818.jpg",
+		"thumbnail": "https://images.pexels.com/photos/10920818/pexels-photo-10920818.jpeg",
 		"collections": "Landscapes"
 	},
 	{
@@ -951,7 +965,7 @@
 		"name": "Pastel 1",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/6WcRZqa.png",
-		"thumbnail": "https://i.imgur.com/6WcRZqah.png",
+		"thumbnail": "https://i.imgur.com/6WcRZqah.jpg",
 		"collections": "Pastel, Aesthetic"
 	},
 	{
@@ -976,17 +990,17 @@
 		"collections": "Texture"
 	},
 	{
-		"name": "Foggy building",
+		"name": "Foggy Building",
 		"author": "ALex Sh",
 		"url": "https://i.imgur.com/n6mqlTt.jpg",
 		"thumbnail": "https://i.imgur.com/n6mqlTth.jpg",
 		"collections": "3D Renders, Backdrops"
 	},
 	{
-		"name": "Wood wallpaper",
+		"name": "Wood",
 		"author": "",
 		"url": "https://i.imgur.com/LwffsoA.jpg",
-		"thumbnail": "https://i.imgur.com/LwffsoA.jpg",
+		"thumbnail": "https://i.imgur.com/LwffsoAh.jpg",
 		"collections": "Texture"
 	},
 	{
@@ -997,7 +1011,7 @@
 		"collections": "Quotes"
 	},
 	{
-		"name": "Peigon on the strings",
+		"name": "Pigeons on the Wire",
 		"author": "",
 		"url": "https://i.imgur.com/fo6sBn2.jpg",
 		"thumbnail": "https://i.imgur.com/fo6sBn2h.jpg",
@@ -1005,12 +1019,13 @@
 	},
 	{
 		"name": "Minimal 25",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1504966981333-1ac8809be1ca?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA1Mg&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/dL8BhXV/photo-1504966981333-1ac8809be1ca.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1504966981333-1ac8809be1ca?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA1Mg&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
-		"name": "Road besides waterways",
+		"name": "Road Beside the Water",
 		"author": "Tanya Grypachevskaya",
 		"url": "https://i.imgur.com/quhSAOh.jpg",
 		"thumbnail": "https://i.imgur.com/quhSAOhh.jpg",
@@ -1018,12 +1033,13 @@
 	},
 	{
 		"name": "Minimal 12",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1497367917223-64c44836be50?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjI2NDYx&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/Qmhcjc4/photo-1497367917223-64c44836be50.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1497367917223-64c44836be50?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjI2NDYx&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
-		"name": "Free hand",
+		"name": "Free Hand",
 		"author": "",
 		"url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/a4bad249699931.58bca27151ee5.jpg",
 		"thumbnail": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/a4bad249699931.58bca27151ee5.jpg",
@@ -1031,23 +1047,18 @@
 	},
 	{
 		"name": "Monument 3",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1535986057686-8302eb74360e?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4680&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1vbnVtZW50c3x8fHx8fDE2NTk4MDM1Njc&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/2MZMfW3/photo-1535986057686-8302eb74360e.jpg",
-		"collections": "Monuments"
+		"thumbnail": "https://images.unsplash.com/photo-1535986057686-8302eb74360e?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4680&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1vbnVtZW50c3x8fHx8fDE2NTk4MDM1Njc&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
+		"collections": "Monuments",
+		"dimensions": "1440x3120"
 	},
 	{
 		"name": "Abstract 7",
-		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/PiecesOfG-2.jpg",
-		"thumbnail": "https://i.ibb.co/jWYH4MR/Pieces-Of-G-2.jpg",
-		"collections": "Abstract"
-	},
-	{
-		"name": "Say Cheese",
 		"author": "",
-		"url": "https://i.pinimg.com/originals/9a/92/71/9a9271c9fcc8f012323ed52474229596.jpg",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/PiecesOfG-2.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/PiecesOfG-2.jpg",
+		"collections": "Abstract"
 	},
 	{
 		"name": "Death Note 2",
@@ -1060,10 +1071,10 @@
 		"name": "Deer",
 		"author": "someone",
 		"url": "https://images.unsplash.com/photo-1635322966219-b75ed372eb01?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2000&q=80",
-		"thumbnail": "https://i.ibb.co/4gPyrKj/photo-1635322966219-b75ed372eb01.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1635322966219-b75ed372eb01?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2000&q=80",
+		"collections": "3D Renders",
 		"dimensions": "4k",
-		"copyright": "Unknown",
-		"collections": "3D Renders"
+		"copyright": "Unknown"
 	},
 	{
 		"name": "Sky and Stars",
@@ -1081,10 +1092,11 @@
 	},
 	{
 		"name": "Minimal 43",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1531062655013-ebcacdf1c350?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTM3&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/dr3SpJM/photo-1531062655013-ebcacdf1c350.jpg",
-		"collections": "Featured,Minimalist"
+		"thumbnail": "https://images.unsplash.com/photo-1531062655013-ebcacdf1c350?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTM3&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist",
+		"dimensions": "1440x3120"
 	},
 	{
 		"name": "Goku",
@@ -1101,31 +1113,32 @@
 		"collections": "Skies"
 	},
 	{
-		"name": "The end of war",
+		"name": "The End of War",
 		"author": "",
 		"url": "https://i.imgur.com/qhw3osF.png",
-		"thumbnail": "https://i.imgur.com/qhw3osFh.png",
+		"thumbnail": "https://i.imgur.com/qhw3osFh.jpg",
 		"collections": "Anime"
 	},
 	{
 		"name": "Minimal 29",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1503669678209-c68d00b3765d?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA4Ng&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/qdbP5d6/photo-1503669678209-c68d00b3765d.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1503669678209-c68d00b3765d?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA4Ng&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist, Black"
 	},
 	{
-		"name": "Ass of Continental GT",
+		"name": "Continental GT Rear",
 		"author": "Rohan",
 		"url": "https://i.imgur.com/ZMhMNiw.jpg",
-		"thumbnail": "https://i.imgur.com/ZMhMNiw.jpg",
+		"thumbnail": "https://i.imgur.com/ZMhMNiwh.jpg",
 		"collections": "Vehicle"
 	},
 	{
-		"name": "IronMan",
+		"name": "Iron Man 2",
 		"author": "",
 		"url": "https://i.imgur.com/8SuMEam.jpg",
-		"thumbnail": "https://i.imgur.com/8SuMEam.jpg",
-		"collections": "Marvel,People"
+		"thumbnail": "https://i.imgur.com/8SuMEamh.jpg",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Diamond Pattern",
@@ -1142,14 +1155,14 @@
 		"collections": "Quotes"
 	},
 	{
-		"name": "Dr.Strange",
+		"name": "Doctor Strange",
 		"author": "",
 		"url": "https://64.media.tumblr.com/c1327dc31c96bbee6c19e8d2a43269a2/tumblr_p3hbk4ue4h1uamz4jo7_1280.png",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://64.media.tumblr.com/c1327dc31c96bbee6c19e8d2a43269a2/tumblr_p3hbk4ue4h1uamz4jo7_1280.png",
+		"collections": "Marvel, People"
 	},
 	{
-		"name": "Dimenstional Structure",
+		"name": "Dimensional Structure",
 		"author": "",
 		"url": "https://i.imgur.com/H3wqWi7.jpg",
 		"thumbnail": "https://i.imgur.com/H3wqWi7h.jpg",
@@ -1164,12 +1177,13 @@
 	},
 	{
 		"name": "Minimal 15",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1544365558-35aa4afcf11f?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY3MDI&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/yn2FTKF/photo-1544365558-35aa4afcf11f.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1544365558-35aa4afcf11f?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY3MDI&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
-		"name": "Car with reflection in water",
+		"name": "Car with Reflection in Water",
 		"author": "Alex Sh",
 		"url": "https://i.imgur.com/fxufCKo.jpg",
 		"thumbnail": "https://i.imgur.com/fxufCKoh.jpg",
@@ -1177,8 +1191,9 @@
 	},
 	{
 		"name": "Minimal 22",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1428908728789-d2de25dbd4e2?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY2OTc&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/NrXNnSv/photo-1428908728789-d2de25dbd4e2.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1428908728789-d2de25dbd4e2?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY2OTc&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
@@ -1189,14 +1204,14 @@
 		"collections": "Minimalist"
 	},
 	{
-		"name": "Fluid",
+		"name": "Fluid 2",
 		"author": "",
 		"url": "https://i.imgur.com/ih2Jvv6.jpg",
 		"thumbnail": "https://i.imgur.com/ih2Jvv6h.jpg",
 		"collections": "Backdrops"
 	},
 	{
-		"name": "Bon Fire",
+		"name": "Bonfire 2",
 		"author": "",
 		"url": "https://i.imgur.com/1iEOgga.jpg",
 		"thumbnail": "https://i.imgur.com/1iEOggah.jpg",
@@ -1220,14 +1235,14 @@
 		"name": "Mission Avenger",
 		"author": "",
 		"url": "https://64.media.tumblr.com/9392c96050e5d5fa680919c274f293b6/tumblr_ohqk4cGDcR1uk58d3o2_1280.jpg",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://64.media.tumblr.com/9392c96050e5d5fa680919c274f293b6/tumblr_ohqk4cGDcR1uk58d3o2_1280.jpg",
+		"collections": "Marvel, People"
 	},
 	{
-		"name": "Gwagon Adventure",
+		"name": "G-Wagon Adventure",
 		"author": "",
 		"url": "https://i.imgur.com/T9daN1m.jpg",
-		"thumbnail": "https://i.imgur.com/eTHuB2Yh.jpg",
+		"thumbnail": "https://i.imgur.com/T9daN1mh.jpg",
 		"collections": "Vehicle"
 	},
 	{
@@ -1238,20 +1253,21 @@
 		"collections": "Minimalist"
 	},
 	{
-		"name": "Cartoon POP art 1",
+		"name": "Cartoon Pop Art 2",
 		"author": "Jared Hair",
 		"url": "https://i.imgur.com/bOAD2DV.jpg",
 		"thumbnail": "https://i.imgur.com/bOAD2DVh.jpg",
-		"collections": "Aesthetic,Backdrops,Abstract,Pastel"
+		"collections": "Aesthetic, Backdrops, Abstract, Pastel"
 	},
 	{
 		"name": "Abstract 16",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/12.png",
-		"thumbnail": "https://i.ibb.co/G3kp8zg/12.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/12.png",
 		"collections": "Abstract"
 	},
 	{
-		"name": "Sky Line through buildings",
+		"name": "Skyline Through Buildings",
 		"author": "",
 		"url": "https://i.imgur.com/TEWQmqJ.jpg",
 		"thumbnail": "https://i.imgur.com/TEWQmqJh.jpg",
@@ -1265,7 +1281,7 @@
 		"collections": "3D Renders, Backdrops"
 	},
 	{
-		"name": "",
+		"name": "Palm Leaves",
 		"author": "Kenrick Mills",
 		"url": "https://i.imgur.com/t3aRcBl.jpg",
 		"thumbnail": "https://i.imgur.com/t3aRcBlh.jpg",
@@ -1294,13 +1310,14 @@
 	},
 	{
 		"name": "Minimal 45",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1475965894430-b05c9d13568a?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTQ4&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/5TwdFSQ/photo-1475965894430-b05c9d13568a.jpg",
-		"collections": "Featured,Minimalist"
+		"thumbnail": "https://images.unsplash.com/photo-1475965894430-b05c9d13568a?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTQ4&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist",
+		"dimensions": "1440x3120"
 	},
 	{
-		"name": "Silhouette of a car",
+		"name": "Silhouette of a Car",
 		"author": "",
 		"url": "https://i.imgur.com/HnLdmBV.jpg",
 		"thumbnail": "https://i.imgur.com/HnLdmBVh.jpg",
@@ -1310,11 +1327,11 @@
 		"name": "Star Wars",
 		"author": "",
 		"url": "https://i.imgur.com/vXHETER.jpg",
-		"thumbnail": "https://i.imgur.com/vXHETER.jpg",
+		"thumbnail": "https://i.imgur.com/vXHETERh.jpg",
 		"collections": "Backdrops"
 	},
 	{
-		"name": "Naruto",
+		"name": "Naruto 2",
 		"author": "",
 		"url": "https://images7.alphacoders.com/772/772910.jpg",
 		"thumbnail": "https://images7.alphacoders.com/772/thumb-1920-772910.jpg",
@@ -1331,25 +1348,25 @@
 		"name": "Cute Demons",
 		"author": "",
 		"url": "https://lh3.googleusercontent.com/-05dLxl2joek/YkDLXZQTXmI/AAAAAAAAAUM/XMqu1PG7vuQ_auyZOA2w3VXOS8H-Vm-EQCNcBGAsYHQ/s1600/1648413526912278-7.png",
-		"thumbnail": "",
+		"thumbnail": "https://lh3.googleusercontent.com/-05dLxl2joek/YkDLXZQTXmI/AAAAAAAAAUM/XMqu1PG7vuQ_auyZOA2w3VXOS8H-Vm-EQCNcBGAsYHQ/s1600/1648413526912278-7.png",
 		"collections": "Aesthetic"
 	},
 	{
-		"name": "Collage",
+		"name": "Collage 2",
 		"author": "",
 		"url": "https://i.imgur.com/mWZKIDT.jpg",
-		"thumbnail": "https://i.imgur.com/mWZKIDTl.jpg",
+		"thumbnail": "https://i.imgur.com/mWZKIDTh.jpg",
 		"collections": "Anime"
 	},
 	{
-		"name": "Red Skel",
+		"name": "Red Skeleton",
 		"author": "Alex Sh",
 		"url": "https://i.imgur.com/zz6fW8H.jpg",
 		"thumbnail": "https://i.imgur.com/zz6fW8Hh.jpg",
 		"collections": "3D Renders, Backdrops"
 	},
 	{
-		"name": "Car in Lavander",
+		"name": "Car in Lavender",
 		"author": "Felipe Dolce",
 		"url": "https://i.imgur.com/3VbBzEj.jpg",
 		"thumbnail": "https://i.imgur.com/3VbBzEjh.jpg",
@@ -1357,26 +1374,28 @@
 	},
 	{
 		"name": "Minimal 39",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1517586979036-b7d1e86b3345?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWwgc2hhZG93fHx8fHx8MTY1OTcwMDQ3Ng&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/XCRm7R6/photo-1517586979036-b7d1e86b3345.jpg",
-		"collections": "Featured,Minimalist"
+		"thumbnail": "https://images.unsplash.com/photo-1517586979036-b7d1e86b3345?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWwgc2hhZG93fHx8fHx8MTY1OTcwMDQ3Ng&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist",
+		"dimensions": "1440x3120"
 	},
 	{
 		"name": "Abstract 21",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/4.png",
-		"thumbnail": "https://i.ibb.co/KhVM7b5/4.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/4.png",
 		"collections": "Abstract"
 	},
 	{
-		"name": "Vase with fresh delicate roses placed on table",
+		"name": "Vase of Roses",
 		"author": "Rikonavt",
 		"url": "https://i.imgur.com/jRt6VRb.jpg",
 		"thumbnail": "https://i.imgur.com/jRt6VRbh.jpg",
 		"collections": "Aesthetic"
 	},
 	{
-		"name": "Never give up",
+		"name": "Never Give Up",
 		"author": "",
 		"url": "https://i.imgur.com/gozFtgw.jpg",
 		"thumbnail": "https://i.imgur.com/gozFtgwh.jpg",
@@ -1393,11 +1412,11 @@
 		"name": "Pastel 8",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/qA5xSDG.png",
-		"thumbnail": "https://i.imgur.com/qA5xSDGh.png",
+		"thumbnail": "https://i.imgur.com/qA5xSDGh.jpg",
 		"collections": "Pastel, Aesthetic"
 	},
 	{
-		"name": "3D",
+		"name": "3D Shapes",
 		"author": "Maximilian Müller",
 		"url": "https://i.imgur.com/3tFUh1H.jpg",
 		"thumbnail": "https://i.imgur.com/3tFUh1Hh.jpg",
@@ -1405,45 +1424,41 @@
 	},
 	{
 		"name": "Minimal 18",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1637511916663-93dd81076890?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY2NjA&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/9Y7tw24/photo-1637511916663-93dd81076890.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1637511916663-93dd81076890?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY2NjA&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist, Black"
 	},
 	{
-		"name": "Infinity War",
-		"author": "",
-		"url": "https://www.itl.cat/pngfile/big/55-551460_neon-avengers-parallax-wallpapers.jpg",
-		"thumbnail": "https://i.ibb.co/ypwXmvx/55-551460-neon-avengers-parallax-wallpapers.jpg",
-		"collections": "Marvel,People"
-	},
-	{
 		"name": "Abstract 23",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/6.png",
-		"thumbnail": "https://i.ibb.co/RS5WRsT/6.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/6.png",
 		"collections": "Abstract"
 	},
 	{
 		"name": "Landscape 1",
 		"author": "someone",
 		"url": "https://images.pexels.com/photos/3565742/pexels-photo-3565742.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
-		"thumbnail": "https://i.ibb.co/f8gf9bR/pexels-photo-3565742.jpg",
+		"thumbnail": "https://images.pexels.com/photos/3565742/pexels-photo-3565742.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
 		"collections": "Landscapes"
 	},
 	{
 		"name": "Abstract 15",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/11.png",
-		"thumbnail": "https://i.ibb.co/3TXPZZB/11.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/11.png",
 		"collections": "Abstract"
 	},
 	{
-		"name": "Rawrrr",
+		"name": "Rawr",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/L5tpoxR.png",
-		"thumbnail": "https://i.imgur.com/L5tpoxRh.png",
+		"thumbnail": "https://i.imgur.com/L5tpoxRh.jpg",
 		"collections": "Aesthetic, Backdrops"
 	},
 	{
-		"name": "Grayscale Photography of Trees",
+		"name": "Misty Forest",
 		"author": "Dương Nhân",
 		"url": "https://i.imgur.com/6I2qVwt.jpg",
 		"thumbnail": "https://i.imgur.com/6I2qVwth.jpg",
@@ -1458,16 +1473,10 @@
 	},
 	{
 		"name": "Minimal 28",
-		"url": "https://images.unsplash.com/photo-1496160568811-aaa6a214c499?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA2MQ&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/Gdvy6M0/photo-1496160568811-aaa6a214c499.jpg",
-		"collections": "Minimalist"
-	},
-	{
-		"name": "Black Panther ",
 		"author": "",
-		"url": "https://w0.peakpx.com/wallpaper/759/286/HD-wallpaper-avengers-electric-electric-blue-magenta-dark-theme-night-dark-mode-marvel-bgmi-amoled-dark-black-panther-pubg-dark.jpg",
-		"thumbnail": "https://w0.peakpx.com/wallpaper/759/286/HD-wallpaper-avengers-electric-electric-blue-magenta-dark-theme-night-dark-mode-marvel-bgmi-amoled-dark-black-panther-pubg-dark.jpg",
-		"collections": "Marvel,People"
+		"url": "https://images.unsplash.com/photo-1496160568811-aaa6a214c499?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA2MQ&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
+		"thumbnail": "https://images.unsplash.com/photo-1496160568811-aaa6a214c499?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA2MQ&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
+		"collections": "Minimalist"
 	},
 	{
 		"name": "Lion",
@@ -1480,7 +1489,7 @@
 		"name": "Yoga se Hoga",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/uqETIEE.png",
-		"thumbnail": "https://i.imgur.com/uqETIEEh.png",
+		"thumbnail": "https://i.imgur.com/uqETIEEh.jpg",
 		"collections": "Aesthetic, Backdrops"
 	},
 	{
@@ -1505,7 +1514,7 @@
 		"collections": "Pastel, Aesthetic"
 	},
 	{
-		"name": "Full moon on Dark night",
+		"name": "Full Moon on Dark Night",
 		"author": "",
 		"url": "https://images.pexels.com/photos/5007442/pexels-photo-5007442.jpeg",
 		"thumbnail": "https://images.pexels.com/photos/5007442/pexels-photo-5007442.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
@@ -1519,7 +1528,7 @@
 		"collections": "Skies"
 	},
 	{
-		"name": "Cute spongey",
+		"name": "Cute SpongeBob",
 		"author": "",
 		"url": "https://i.imgur.com/DMERMhH.jpg",
 		"thumbnail": "https://i.imgur.com/DMERMhHh.jpg",
@@ -1527,10 +1536,11 @@
 	},
 	{
 		"name": "Monument 5",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1583270425012-1de82718620e?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4680&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1vbnVtZW50c3x8fHx8fDE2NTk4MDM1NzI&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/9bWwKFK/photo-1583270425012-1de82718620e.jpg",
-		"collections": "Monuments"
+		"thumbnail": "https://images.unsplash.com/photo-1583270425012-1de82718620e?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4680&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1vbnVtZW50c3x8fHx8fDE2NTk4MDM1NzI&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
+		"collections": "Monuments",
+		"dimensions": "1440x3120"
 	},
 	{
 		"name": "Captain Marvel",
@@ -1555,14 +1565,16 @@
 	},
 	{
 		"name": "Abstract 24",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/7.png",
-		"thumbnail": "https://i.ibb.co/QjspR1X/7.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/7.png",
 		"collections": "Abstract"
 	},
 	{
 		"name": "Minimal 10",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjI2NDUw&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/wwqQXRf/photo-1533090161767-e6ffed986c88.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjI2NDUw&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
@@ -1573,14 +1585,14 @@
 		"collections": "Anime"
 	},
 	{
-		"name": "Fluido 3",
+		"name": "Fluid 3",
 		"author": "",
 		"url": "https://i.imgur.com/9m4WsRs.jpg",
 		"thumbnail": "https://i.imgur.com/9m4WsRsh.jpg",
 		"collections": "Backdrops"
 	},
 	{
-		"name": "Adapt evolve overcome",
+		"name": "Adapt Evolve Overcome",
 		"author": "",
 		"url": "https://i.imgur.com/8nZ1VfC.jpg",
 		"thumbnail": "https://i.imgur.com/8nZ1VfCh.jpg",
@@ -1591,12 +1603,13 @@
 		"author": "Moein Shekarchi and Samare Sadeghi",
 		"url": "https://i.imgur.com/3bNvxET.jpg",
 		"thumbnail": "https://i.imgur.com/3bNvxETh.jpg",
-		"collections": "People,Aesthetic,Backdrops,Pastel"
+		"collections": "People, Aesthetic, Backdrops, Pastel"
 	},
 	{
 		"name": "Minimal 1",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1504198266287-1659872e6590?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4800&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjIzNzM1&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
-		"thumbnail": "https://i.ibb.co/xDN2tDQ/photo-1504198266287-1659872e6590.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1504198266287-1659872e6590?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4800&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjIzNzM1&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
 		"collections": "Minimalist"
 	},
 	{
@@ -1607,10 +1620,10 @@
 		"collections": "Minimalist"
 	},
 	{
-		"name": "🙂",
+		"name": "Smile",
 		"author": "",
 		"url": "https://lh3.googleusercontent.com/-xogBS0YDZg4/YkDLeXXBDPI/AAAAAAAAAUo/aDsIhbzju4ceDrnIFHNL2l3LgqyEmzbqgCNcBGAsYHQ/s1600/1648413557586528-2.png",
-		"thumbnail": "",
+		"thumbnail": "https://lh3.googleusercontent.com/-xogBS0YDZg4/YkDLeXXBDPI/AAAAAAAAAUo/aDsIhbzju4ceDrnIFHNL2l3LgqyEmzbqgCNcBGAsYHQ/s1600/1648413557586528-2.png",
 		"collections": "Aesthetic"
 	},
 	{
@@ -1621,28 +1634,28 @@
 		"collections": "Vehicle"
 	},
 	{
-		"name": "Sleepy Head 2.0",
+		"name": "Sleepy Head",
 		"author": "Moein Shekarchi and Samare Sadeghi",
 		"url": "https://i.imgur.com/IhLcF0T.jpg",
 		"thumbnail": "https://i.imgur.com/IhLcF0Th.jpg",
-		"collections": "People,Aesthetic,Backdrops,Pastel"
+		"collections": "People, Aesthetic, Backdrops, Pastel"
 	},
 	{
-		"name": "Hallow Cubes",
+		"name": "Hollow Cubes",
 		"author": "Steve Johnson",
 		"url": "https://i.imgur.com/1deQgaF.jpg",
 		"thumbnail": "https://i.imgur.com/1deQgaFh.jpg",
 		"collections": "3D Renders, Backdrops"
 	},
 	{
-		"name": "Circles",
+		"name": "Circles 2",
 		"author": "",
 		"url": "https://i.imgur.com/XqwMvIN.jpg",
 		"thumbnail": "https://i.imgur.com/XqwMvINh.jpg",
 		"collections": "3D Renders, Backdrops"
 	},
 	{
-		"name": "Coconut tree below Skies",
+		"name": "Coconut Tree Under the Sky",
 		"author": "Zach Vessels",
 		"url": "https://i.imgur.com/HOFzmNn.jpg",
 		"thumbnail": "https://i.imgur.com/HOFzmNnh.jpg",
@@ -1664,19 +1677,20 @@
 	},
 	{
 		"name": "Abstract 20",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/3.png",
-		"thumbnail": "https://i.ibb.co/vjKyTxX/3.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/3.png",
 		"collections": "Abstract"
 	},
 	{
-		"name": "Bum of Continental",
+		"name": "Continental GT Rear 2",
 		"author": "Rohan",
 		"url": "https://i.imgur.com/d9WkkTO.jpg",
-		"thumbnail": "https://i.imgur.com/d9WkkTO.jpg",
+		"thumbnail": "https://i.imgur.com/d9WkkTOh.jpg",
 		"collections": "Vehicle"
 	},
 	{
-		"name": "Rust Ship on beach",
+		"name": "Rust Ship on Beach",
 		"author": "",
 		"url": "https://i.imgur.com/kmQ78Ng.jpg",
 		"thumbnail": "https://i.imgur.com/kmQ78Ngh.jpg",
@@ -1691,10 +1705,11 @@
 	},
 	{
 		"name": "Minimal 34",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1502743780242-f10d2ce370f3?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTQ0&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/QmTLRQP/photo-1502743780242-f10d2ce370f3.jpg",
-		"collections": "Featured,Minimalist"
+		"thumbnail": "https://images.unsplash.com/photo-1502743780242-f10d2ce370f3?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTQ0&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist",
+		"dimensions": "1440x3120"
 	},
 	{
 		"name": "Gradient Fluid",
@@ -1704,14 +1719,14 @@
 		"collections": "3D Renders"
 	},
 	{
-		"name": "Chainasawman",
+		"name": "Chainsaw Man",
 		"author": "flyar9art",
 		"url": "https://i.imgur.com/JUbwCdb.jpg",
 		"thumbnail": "https://i.imgur.com/JUbwCdbh.jpg",
 		"collections": "Anime"
 	},
 	{
-		"name": "Gwagon Classic",
+		"name": "G-Wagon Classic",
 		"author": "",
 		"url": "https://i.imgur.com/tg8yCGu.jpg",
 		"thumbnail": "https://i.imgur.com/tg8yCGuh.jpg",
@@ -1721,8 +1736,8 @@
 		"name": "Assemble",
 		"author": "",
 		"url": "https://64.media.tumblr.com/9a7df1a1d701b71021b40a62d3199219/tumblr_ohqk4cGDcR1uk58d3o1_1280.jpg",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://64.media.tumblr.com/9a7df1a1d701b71021b40a62d3199219/tumblr_ohqk4cGDcR1uk58d3o1_1280.jpg",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Minato Namikaze",
@@ -1746,7 +1761,7 @@
 		"collections": "Nature"
 	},
 	{
-		"name": "Astronaut flying",
+		"name": "Astronaut Flying",
 		"author": "Alex Sh",
 		"url": "https://i.imgur.com/QgfQrH9.jpg",
 		"thumbnail": "https://i.imgur.com/QgfQrH9h.jpg",
@@ -1754,13 +1769,14 @@
 	},
 	{
 		"name": "Minimal 44",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1531265726475-52ad60219627?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTQx&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/cF1Dcpx/photo-1531265726475-52ad60219627.jpg",
-		"collections": "Featured,Minimalist"
+		"thumbnail": "https://images.unsplash.com/photo-1531265726475-52ad60219627?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTQx&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist",
+		"dimensions": "1440x3120"
 	},
 	{
-		"name": "Rays through clouds",
+		"name": "Rays Through Clouds",
 		"author": "",
 		"url": "https://i.imgur.com/l4IorLG.jpg",
 		"thumbnail": "https://i.imgur.com/l4IorLGh.jpg",
@@ -1768,8 +1784,9 @@
 	},
 	{
 		"name": "Abstract 26",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/9.png",
-		"thumbnail": "https://i.ibb.co/Y7j41wY/9.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/9.png",
 		"collections": "Abstract"
 	},
 	{
@@ -1783,25 +1800,25 @@
 		"name": "Big Names",
 		"author": "",
 		"url": "https://lh3.googleusercontent.com/-5iL8cXRNurU/YkDLZvUY5sI/AAAAAAAAAUU/_u4r1OjW8ZULwek2UUc0eaBRo2CXknn2ACNcBGAsYHQ/s1600/1648413533436901-6.png",
-		"thumbnail": "",
+		"thumbnail": "https://lh3.googleusercontent.com/-5iL8cXRNurU/YkDLZvUY5sI/AAAAAAAAAUU/_u4r1OjW8ZULwek2UUc0eaBRo2CXknn2ACNcBGAsYHQ/s1600/1648413533436901-6.png",
 		"collections": "Aesthetic"
 	},
 	{
 		"name": "Interior of Turkey",
 		"author": "Ahmed",
 		"url": "https://images.pexels.com/photos/6792006/pexels-photo-6792006.jpeg",
-		"thumbnail": "https://i.ibb.co/yygXkc0/pexels-photo-6792006.jpg",
+		"thumbnail": "https://images.pexels.com/photos/6792006/pexels-photo-6792006.jpeg",
 		"collections": "Monuments"
 	},
 	{
-		"name": "Appo Fluid",
+		"name": "Apple Fluid",
 		"author": "",
 		"url": "https://i.imgur.com/fB3fw5r.jpg",
 		"thumbnail": "https://i.imgur.com/fB3fw5rh.jpg",
 		"collections": "Backdrops"
 	},
 	{
-		"name": "Sun Flower",
+		"name": "Sunflower",
 		"author": "",
 		"url": "https://i.imgur.com/rqfJkhx.jpg",
 		"thumbnail": "https://i.imgur.com/rqfJkhxh.jpg",
@@ -1815,31 +1832,33 @@
 		"collections": "Black, Aesthetic"
 	},
 	{
-		"name": "3d Space",
+		"name": "3D Space",
 		"author": "",
 		"url": "https://i.imgur.com/eJlDztn.jpg",
-		"thumbnail": "https://i.imgur.com/eJlDztn.jpg",
-		"collections": "3D Renders,Texture"
+		"thumbnail": "https://i.imgur.com/eJlDztnh.jpg",
+		"collections": "3D Renders, Texture"
 	},
 	{
 		"name": "Minimal 36",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1498335746477-0c73d7353a07?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTUy&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/Qdwyvx0/photo-1498335746477-0c73d7353a07.jpg",
-		"collections": "Featured,Minimalist"
+		"thumbnail": "https://images.unsplash.com/photo-1498335746477-0c73d7353a07?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTUy&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist",
+		"dimensions": "1440x3120"
 	},
 	{
 		"name": "Monument 4",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1596719033520-39451c977876?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4680&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1vbnVtZW50c3x8fHx8fDE2NTk4MDM1Njk&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/p0C6pC2/photo-1596719033520-39451c977876.jpg",
-		"collections": "Monuments"
+		"thumbnail": "https://images.unsplash.com/photo-1596719033520-39451c977876?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4680&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1vbnVtZW50c3x8fHx8fDE2NTk4MDM1Njk&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
+		"collections": "Monuments",
+		"dimensions": "1440x3120"
 	},
 	{
 		"name": "Brands",
 		"author": "",
 		"url": "https://lh3.googleusercontent.com/-mg73lRAc4rU/YkDLRcamn5I/AAAAAAAAAT8/VLy8F4Ycanc0Eg_XfGduF0fQ9_nV5ba4gCNcBGAsYHQ/s1600/1648413500543607-10.png",
-		"thumbnail": "",
+		"thumbnail": "https://lh3.googleusercontent.com/-mg73lRAc4rU/YkDLRcamn5I/AAAAAAAAAT8/VLy8F4Ycanc0Eg_XfGduF0fQ9_nV5ba4gCNcBGAsYHQ/s1600/1648413500543607-10.png",
 		"collections": "Aesthetic"
 	},
 	{
@@ -1851,10 +1870,11 @@
 	},
 	{
 		"name": "Minimal 46",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1504548840739-580b10ae7715?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTU0&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/jkgL3n2/photo-1504548840739-580b10ae7715.jpg",
-		"collections": "Featured,Minimalist"
+		"thumbnail": "https://images.unsplash.com/photo-1504548840739-580b10ae7715?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTU0&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist",
+		"dimensions": "1440x3120"
 	},
 	{
 		"name": "Cute Cat",
@@ -1871,10 +1891,10 @@
 		"collections": "Anime"
 	},
 	{
-		"name": "Sunset",
+		"name": "Sunset 2",
 		"author": "",
 		"url": "https://i.imgur.com/Lg0NK7g.jpg",
-		"thumbnail": "https://i.imgur.com/Lg0NK7g.jpg",
+		"thumbnail": "https://i.imgur.com/Lg0NK7gh.jpg",
 		"collections": "Backdrops"
 	},
 	{
@@ -1895,32 +1915,32 @@
 		"name": "Pastel 14",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/Fx2rR5y.png",
-		"thumbnail": "https://i.imgur.com/Fx2rR5yh.png",
+		"thumbnail": "https://i.imgur.com/Fx2rR5yh.jpg",
 		"collections": "Pastel, Aesthetic"
 	},
 	{
-		"name": "Sleepy Head 1.0",
+		"name": "Sleepy Head 2",
 		"author": "Moein Shekarchi and Samare Sadeghi",
 		"url": "https://i.imgur.com/0GD2D8n.jpg",
 		"thumbnail": "https://i.imgur.com/0GD2D8nh.jpg",
-		"collections": "People,Aesthetic,Backdrops,Pastel"
+		"collections": "People, Aesthetic, Backdrops, Pastel"
 	},
 	{
-		"name": "Dry Land",
+		"name": "Marble",
 		"author": "",
 		"url": "https://i.imgur.com/fIsspyq.jpg",
 		"thumbnail": "https://i.imgur.com/fIsspyqh.jpg",
 		"collections": "Texture"
 	},
 	{
-		"name": "Red maze",
+		"name": "Red Maze",
 		"author": "Arthur Mazi",
 		"url": "https://i.imgur.com/ndknqqz.jpg",
 		"thumbnail": "https://i.imgur.com/ndknqqzh.jpg",
 		"collections": "3D Renders, Backdrops"
 	},
 	{
-		"name": "Fluido",
+		"name": "Fluid 4",
 		"author": "",
 		"url": "https://i.imgur.com/M3wLrB6.jpg",
 		"thumbnail": "https://i.imgur.com/M3wLrB6h.jpg",
@@ -1942,46 +1962,49 @@
 	},
 	{
 		"name": "Minimal 40",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1526545208836-2364475bc672?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWwgc2hhZG93fHx8fHx8MTY1OTcwMDQ3OQ&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/f8GkCqT/photo-1526545208836-2364475bc672.jpg",
-		"collections": "Featured,Minimalist"
+		"thumbnail": "https://images.unsplash.com/photo-1526545208836-2364475bc672?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWwgc2hhZG93fHx8fHx8MTY1OTcwMDQ3OQ&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist",
+		"dimensions": "1440x3120"
 	},
 	{
 		"name": "Magical Sky",
 		"author": "Someone",
 		"url": "https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg",
-		"thumbnail": "https://i.ibb.co/TTzdZPs/pexels-photo-1624496.jpg",
+		"thumbnail": "https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg",
 		"collections": "Landscapes"
 	},
 	{
 		"name": "Landscape 4",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1575761344173-aa186491c120?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGxhbmRzY2FwZXx8fHx8fDE2NTk2MjI4NDI&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "",
+		"thumbnail": "https://images.unsplash.com/photo-1575761344173-aa186491c120?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGxhbmRzY2FwZXx8fHx8fDE2NTk2MjI4NDI&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Landscapes"
 	},
 	{
-		"name": "Another f Day",
+		"name": "Another Day",
 		"author": "",
 		"url": "https://lh3.googleusercontent.com/-winxww33ZK0/YkDLhDKikkI/AAAAAAAAAUw/segI4e_VRGAmcZ1sWF7DjGh_04EvOZRtwCNcBGAsYHQ/s1600/1648413565010746-0.png",
-		"thumbnail": "",
+		"thumbnail": "https://lh3.googleusercontent.com/-winxww33ZK0/YkDLhDKikkI/AAAAAAAAAUw/segI4e_VRGAmcZ1sWF7DjGh_04EvOZRtwCNcBGAsYHQ/s1600/1648413565010746-0.png",
 		"collections": "Aesthetic"
 	},
 	{
 		"name": "Abstract 6",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/PiecesOfG-1.jpg",
-		"thumbnail": "https://i.ibb.co/W3w8Kgx/Pieces-Of-G-1.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/PiecesOfG-1.jpg",
 		"collections": "Abstract"
 	},
 	{
-		"name": "3d pipe",
+		"name": "3D Pipe",
 		"author": "",
 		"url": "https://i.imgur.com/NGIXuSJ.jpg",
 		"thumbnail": "https://i.imgur.com/NGIXuSJh.jpg",
 		"collections": "3D Renders, Backdrops"
 	},
 	{
-		"name": "Gwagon Trek",
+		"name": "G-Wagon Trek",
 		"author": "",
 		"url": "https://i.imgur.com/PxMOnkK.jpg",
 		"thumbnail": "https://i.imgur.com/PxMOnkKh.jpg",
@@ -1991,13 +2014,14 @@
 		"name": "Yellow Pastel Wall",
 		"author": "",
 		"url": "https://i.imgur.com/hEevivv.jpg",
-		"thumbnail": "https://i.imgur.com/hEevivv.jpg",
+		"thumbnail": "https://i.imgur.com/hEevivvh.jpg",
 		"collections": "Texture"
 	},
 	{
 		"name": "Minimal 14",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1500239038240-9b3b8bac73c3?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWwsYmxhY2t8fHx8fHwxNjU5NjI2NTk2&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/fYdw35R/photo-1500239038240-9b3b8bac73c3.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1500239038240-9b3b8bac73c3?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWwsYmxhY2t8fHx8fHwxNjU5NjI2NTk2&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
@@ -2012,21 +2036,14 @@
 		"author": "Moein Shekarchi and Samare Sadeghi",
 		"url": "https://i.imgur.com/NMcACMu.jpg",
 		"thumbnail": "https://i.imgur.com/NMcACMuh.jpg",
-		"collections": "People,Aesthetic,Backdrops,Pastel"
+		"collections": "People, Aesthetic, Backdrops, Pastel"
 	},
 	{
-		"name": "!!",
+		"name": "Exclaim",
 		"author": "Jared Hair",
 		"url": "https://i.imgur.com/oGHsZWu.png",
-		"thumbnail": "https://i.imgur.com/oGHsZWuh.png",
-		"collections": "Aesthetic,Backdrops,Abstract,Pastel"
-	},
-	{
-		"name": "Get Ready",
-		"author": "",
-		"url": "https://i.imgur.com/mJh7pa4.jpg",
-		"thumbnail": "https://i.imgur.com/mJh7pa4h.jpg",
-		"collections": "Quotes"
+		"thumbnail": "https://i.imgur.com/oGHsZWuh.jpg",
+		"collections": "Aesthetic, Backdrops, Abstract, Pastel"
 	},
 	{
 		"name": "Leopard",
@@ -2036,21 +2053,14 @@
 		"collections": "Animals"
 	},
 	{
-		"name": "Sandy",
-		"author": "",
-		"url": "https://flyingcdn-e81424e1.b-cdn.net/wp-content/uploads/2020/05/pexels-adrien-olichon-2931286-1024x1536.jpg",
-		"thumbnail": "https://flyingcdn-e81424e1.b-cdn.net/wp-content/uploads/2020/05/pexels-adrien-olichon-2931286-1024x1536.jpg",
-		"collections": "Black, Aesthetic"
-	},
-	{
-		"name": "Red and Blue Fludio",
+		"name": "Red and Blue Fluid",
 		"author": "",
 		"url": "https://i.imgur.com/YP7UH3w.jpg",
-		"thumbnail": "https://i.imgur.com/YP7UH3w.jpg",
+		"thumbnail": "https://i.imgur.com/YP7UH3wh.jpg",
 		"collections": "Aesthetic"
 	},
 	{
-		"name": "Naruto",
+		"name": "Naruto 3",
 		"author": "",
 		"url": "https://i.pinimg.com/originals/bb/2e/e9/bb2ee99bc284f89122a1acf1f84703e6.jpg",
 		"thumbnail": "https://i.imgur.com/7mpF5xOh.jpg",
@@ -2072,8 +2082,9 @@
 	},
 	{
 		"name": "Abstract 4",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/Floating-6.png",
-		"thumbnail": "https://i.ibb.co/wW1ZrWJ/Floating-6.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/Floating-6.png",
 		"collections": "Abstract"
 	},
 	{
@@ -2084,21 +2095,21 @@
 		"collections": "3D Renders, Backdrops"
 	},
 	{
-		"name": "Bicyclist Riding ",
+		"name": "Bicyclist Riding",
 		"author": "",
 		"url": "https://i.imgur.com/U2c1YvI.jpg",
 		"thumbnail": "https://i.imgur.com/U2c1YvIh.jpg",
 		"collections": "Vehicle"
 	},
 	{
-		"name": "Blur-O-Dark",
+		"name": "Dark Blur",
 		"author": "",
 		"url": "https://i.imgur.com/U8qRA0A.jpg",
 		"thumbnail": "https://i.imgur.com/U8qRA0Ah.jpg",
 		"collections": "Backdrops"
 	},
 	{
-		"name": "Gwagon Quest",
+		"name": "G-Wagon Quest",
 		"author": "",
 		"url": "https://i.imgur.com/eTHuB2Y.jpg",
 		"thumbnail": "https://i.imgur.com/eTHuB2Yh.jpg",
@@ -2123,9 +2134,9 @@
 		"author": "Cash Macanaya",
 		"url": "https://images.unsplash.com/photo-1646237023864-8f1daf930976?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2160&q=80",
 		"thumbnail": "https://images.unsplash.com/photo-1646237023864-8f1daf930976?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2160&q=80",
+		"collections": "3D Renders",
 		"dimensions": "4k",
-		"copyright": "Unknown",
-		"collections": "3D Renders"
+		"copyright": "Unknown"
 	},
 	{
 		"name": "Pastel 19",
@@ -2142,14 +2153,7 @@
 		"collections": "1:1"
 	},
 	{
-		"name": "Marble",
-		"author": "",
-		"url": "https://i.imgur.com/fIsspyq.jpg",
-		"thumbnail": "https://i.imgur.com/fIsspyqh.jpg",
-		"collections": "Texture"
-	},
-	{
-		"name": "Modern+Vintage",
+		"name": "Modern + Vintage",
 		"author": "Alex Sh",
 		"url": "https://i.imgur.com/5lI5ova.jpg",
 		"thumbnail": "https://i.imgur.com/5lI5ovah.jpg",
@@ -2157,8 +2161,9 @@
 	},
 	{
 		"name": "Minimal 2",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1533038590840-1cde6e668a91?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjIzNDMx&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/5LvtSMh/photo-1533038590840-1cde6e668a91.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1533038590840-1cde6e668a91?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjIzNDMx&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
@@ -2169,7 +2174,7 @@
 		"collections": "Backdrops"
 	},
 	{
-		"name": "Black and white sand dunes",
+		"name": "Black and White Sand Dunes",
 		"author": "",
 		"url": "https://images.pexels.com/photos/2923591/pexels-photo-2923591.jpeg",
 		"thumbnail": "https://images.pexels.com/photos/2923591/pexels-photo-2923591.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
@@ -2180,7 +2185,7 @@
 		"author": "Moein Shekarchi and Samare Sadeghi",
 		"url": "https://i.imgur.com/VYM9Pbz.jpg",
 		"thumbnail": "https://i.imgur.com/VYM9Pbzh.jpg",
-		"collections": "People,Aesthetic,Backdrops,Pastel"
+		"collections": "People, Aesthetic, Backdrops, Pastel"
 	},
 	{
 		"name": "Confused",
@@ -2207,13 +2212,14 @@
 		"name": "Wave",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/xGo1oIr.png",
-		"thumbnail": "https://i.imgur.com/xGo1oIrh.png",
+		"thumbnail": "https://i.imgur.com/xGo1oIrh.jpg",
 		"collections": "Aesthetic, Backdrops"
 	},
 	{
 		"name": "Minimal 27",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1482881497185-d4a9ddbe4151?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA2MA&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/vD6fpbq/photo-1482881497185-d4a9ddbe4151.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1482881497185-d4a9ddbe4151?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA2MA&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
@@ -2225,8 +2231,9 @@
 	},
 	{
 		"name": "Landscape 8",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1507608869274-d3177c8bb4c7?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGxhbmRzY2FwZXx8fHx8fDE2NTk2MjMxODI&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/mNm7L06/photo-1507608869274-d3177c8bb4c7.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1507608869274-d3177c8bb4c7?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGxhbmRzY2FwZXx8fHx8fDE2NTk2MjMxODI&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Landscapes"
 	},
 	{
@@ -2237,21 +2244,21 @@
 		"collections": "Pastel, Aesthetic"
 	},
 	{
-		"name": "IronMan",
+		"name": "Iron Man 3",
 		"author": "",
 		"url": "https://cdn.wallpapersafari.com/9/58/6i5ZRD.jpg",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://cdn.wallpapersafari.com/9/58/6i5ZRD.jpg",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "4 Split",
 		"author": "",
 		"url": "https://i.imgur.com/ki7I3uB.jpg",
 		"thumbnail": "https://i.imgur.com/ki7I3uBh.jpg",
-		"collections": "Marvel,People"
+		"collections": "Marvel, People"
 	},
 	{
-		"name": "Orange toned car",
+		"name": "Orange Toned Car",
 		"author": "",
 		"url": "https://i.imgur.com/ImWUMAs.jpg",
 		"thumbnail": "https://i.imgur.com/ImWUMAsh.jpg",
@@ -2259,10 +2266,11 @@
 	},
 	{
 		"name": "Monument 2",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1570556979571-aa4c0c3fab40?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4680&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1vbnVtZW50c3x8fHx8fDE2NTk4MDM1NjU&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/jw7Px1W/photo-1570556979571-aa4c0c3fab40.jpg",
-		"collections": "Monuments"
+		"thumbnail": "https://images.unsplash.com/photo-1570556979571-aa4c0c3fab40?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4680&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1vbnVtZW50c3x8fHx8fDE2NTk4MDM1NjU&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
+		"collections": "Monuments",
+		"dimensions": "1440x3120"
 	},
 	{
 		"name": "Blue Hole",
@@ -2280,14 +2288,16 @@
 	},
 	{
 		"name": "Abstract 8",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/PiecesOfG-3.jpg",
-		"thumbnail": "https://i.ibb.co/19f7cqy/Pieces-Of-G-3.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/PiecesOfG-3.jpg",
 		"collections": "Abstract"
 	},
 	{
 		"name": "Abstract 13",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/1.png",
-		"thumbnail": "https://i.ibb.co/JFyFwBL/1.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/1.png",
 		"collections": "Abstract"
 	},
 	{
@@ -2298,7 +2308,7 @@
 		"collections": "Skies"
 	},
 	{
-		"name": "No fear",
+		"name": "No Fear",
 		"author": "",
 		"url": "https://i.imgur.com/hzyCtit.jpg",
 		"thumbnail": "https://i.imgur.com/hzyCtith.jpg",
@@ -2308,15 +2318,15 @@
 		"name": "Illustration",
 		"author": "",
 		"url": "https://i.redd.it/lwp8nfv0hup31.jpg",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://i.redd.it/lwp8nfv0hup31.jpg",
+		"collections": "Marvel, People"
 	},
 	{
-		"name": "POP Boy",
+		"name": "Pop Boy",
 		"author": "Jared Hair",
 		"url": "https://i.imgur.com/urwIac2.png",
-		"thumbnail": "https://i.imgur.com/urwIac2h.png",
-		"collections": "Aesthetic,Backdrops,Abstract,Pastel"
+		"thumbnail": "https://i.imgur.com/urwIac2h.jpg",
+		"collections": "Aesthetic, Backdrops, Abstract, Pastel"
 	},
 	{
 		"name": "Purple Sky",
@@ -2334,18 +2344,19 @@
 	},
 	{
 		"name": "Minimal 23",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY3MjY&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/G20n1Q8/photo-1469854523086-cc02fe5d8800.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY3MjY&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
-		"name": "Pink paper tree",
+		"name": "Pink Paper Tree",
 		"author": "someone",
 		"url": "https://images.unsplash.com/photo-1630857453903-0386bfb0d990?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2160&q=80",
-		"thumbnail": "https://i.ibb.co/tbf9kPy/photo-1630857453903-0386bfb0d990.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1630857453903-0386bfb0d990?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2160&q=80",
+		"collections": "3D Renders",
 		"dimensions": "2160x3840",
-		"copyright": "Free (do whatever you want)",
-		"collections": "3D Renders"
+		"copyright": "Free (do whatever you want)"
 	},
 	{
 		"name": "Cloudy",
@@ -2355,32 +2366,33 @@
 		"collections": "Skies"
 	},
 	{
-		"name": "Red Minima Mountain",
+		"name": "Red Minimal Mountain",
 		"author": "someone",
 		"url": "https://i.postimg.cc/wxZYgXZv/885155.jpg",
 		"thumbnail": "https://i.postimg.cc/wxZYgXZv/885155.jpg",
+		"collections": "Landscapes",
 		"dimensions": "1280x720",
-		"copyright": "Free (do whatever you want)",
-		"collections": "Landscapes"
+		"copyright": "Free (do whatever you want)"
 	},
 	{
 		"name": "A Ferry Boat",
 		"author": "ibookrt",
 		"url": "https://images.pexels.com/photos/8383572/pexels-photo-8383572.jpeg",
-		"thumbnail": "https://i.ibb.co/sHgDkQg/pexels-photo-8383572.jpg",
+		"thumbnail": "https://images.pexels.com/photos/8383572/pexels-photo-8383572.jpeg",
 		"collections": "Landscapes"
 	},
 	{
 		"name": "Thug",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/UM9sS36.png",
-		"thumbnail": "https://i.imgur.com/UM9sS36h.png",
+		"thumbnail": "https://i.imgur.com/UM9sS36h.jpg",
 		"collections": "Aesthetic, Backdrops"
 	},
 	{
 		"name": "Abstract 17",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/13.png",
-		"thumbnail": "https://i.ibb.co/3cHJzy0/13.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/13.png",
 		"collections": "Abstract"
 	},
 	{
@@ -2391,7 +2403,7 @@
 		"collections": "Texture"
 	},
 	{
-		"name": "Cars on Road in City during Night Time",
+		"name": "City Traffic at Night",
 		"author": "KEHN HERMANO",
 		"url": "https://i.imgur.com/99XqtXe.jpg",
 		"thumbnail": "https://i.imgur.com/99XqtXeh.jpg",
@@ -2408,14 +2420,14 @@
 		"name": "No Stairs",
 		"author": "",
 		"url": "https://64.media.tumblr.com/e76ed719e9afb92e489d52014d8c0145/tumblr_pr95kv8a0q1xpjiuvo4_1280.png",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://64.media.tumblr.com/e76ed719e9afb92e489d52014d8c0145/tumblr_pr95kv8a0q1xpjiuvo4_1280.png",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Nostalgia Radio",
 		"author": "",
 		"url": "https://i.imgur.com/dPKoTuL.jpg",
-		"thumbnail": "https://i.imgur.com/dPKoTuL.jpg",
+		"thumbnail": "https://i.imgur.com/dPKoTuLh.jpg",
 		"collections": "Abstract, Aesthetic"
 	},
 	{
@@ -2433,7 +2445,7 @@
 		"collections": "Animals"
 	},
 	{
-		"name": "husky Doggo",
+		"name": "Husky",
 		"author": "Honza Reznik",
 		"url": "https://i.imgur.com/D8G9ASPh.jpg",
 		"thumbnail": "https://i.imgur.com/D8G9ASP.jpg",
@@ -2447,16 +2459,17 @@
 		"collections": "1:1"
 	},
 	{
-		"name": "Scrammbled Foil",
+		"name": "Scrambled Foil",
 		"author": "",
 		"url": "https://i.imgur.com/yw1pDal.jpg",
-		"thumbnail": "https://i.imgur.com/yw1pDal.jpg",
+		"thumbnail": "https://i.imgur.com/yw1pDalh.jpg",
 		"collections": "Texture"
 	},
 	{
 		"name": "Abstract 5",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/Floating-5.jpg",
-		"thumbnail": "https://i.ibb.co/9Ts11bn/Floating-5.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/Floating-5.jpg",
 		"collections": "Abstract"
 	},
 	{
@@ -2467,7 +2480,7 @@
 		"collections": "Anime"
 	},
 	{
-		"name": "Light house and astro",
+		"name": "Lighthouse and Astronaut",
 		"author": "",
 		"url": "https://i.imgur.com/eRBw7VM.jpg",
 		"thumbnail": "https://i.imgur.com/eRBw7VMh.jpg",
@@ -2481,7 +2494,7 @@
 		"collections": "1:1"
 	},
 	{
-		"name": "Sunset",
+		"name": "Sunset 3",
 		"author": "Henrik L.",
 		"url": "https://i.imgur.com/8ogHxCk.jpg",
 		"thumbnail": "https://i.imgur.com/8ogHxCkh.jpg",
@@ -2512,13 +2525,13 @@
 		"name": "Building",
 		"author": "unknown",
 		"url": "https://images.unsplash.com/photo-1647725904168-acaa7ef93d73?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2800&q=80",
-		"thumbnail": "https://i.ibb.co/DtvcpsT/photo-1647725904168-acaa7ef93d73.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1647725904168-acaa7ef93d73?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2800&q=80",
+		"collections": "3D Renders",
 		"dimensions": "370x800",
-		"copyright": "Free (do whatever you want)",
-		"collections": "3D Renders"
+		"copyright": "Free (do whatever you want)"
 	},
 	{
-		"name": "Landscape Photography of Snowy Mountain",
+		"name": "Snowy Mountain",
 		"author": "eberhard grossgasteiger",
 		"url": "https://i.imgur.com/8zO0Iy8.jpg",
 		"thumbnail": "https://i.imgur.com/8zO0Iy8h.jpg",
@@ -2528,36 +2541,23 @@
 		"name": "Liquified Wall",
 		"author": "",
 		"url": "https://i.imgur.com/5pU0nlI.jpg",
-		"thumbnail": "https://i.imgur.com/5pU0nlI.jpg",
+		"thumbnail": "https://i.imgur.com/5pU0nlIh.jpg",
 		"collections": "Texture"
 	},
 	{
 		"name": "Minimal 33",
-		"url": "https://images.unsplash.com/photo-1502809737437-1d85c70dd2ca?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTcz&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/wdy8GVQ/photo-1502809737437-1d85c70dd2ca.jpg",
-		"collections": "Featured,Minimalist"
-	},
-	{
-		"name": "Gwagon Roamer",
 		"author": "",
-		"url": "https://i.imgur.com/MJ0jUV1.jpg",
-		"thumbnail": "https://i.imgur.com/b8AfE8ih.jpg",
-		"collections": "Vehicle"
+		"url": "https://images.unsplash.com/photo-1502809737437-1d85c70dd2ca?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTcz&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"thumbnail": "https://images.unsplash.com/photo-1502809737437-1d85c70dd2ca?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTcz&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist",
+		"dimensions": "1440x3120"
 	},
 	{
-		"name": "Dark pink Skies",
+		"name": "Dark Pink Skies",
 		"author": "",
 		"url": "https://i.imgur.com/B7v7dn3.jpg",
 		"thumbnail": "https://i.imgur.com/B7v7dn3h.jpg",
 		"collections": "Skies"
-	},
-	{
-		"name": "Greyed Sand",
-		"author": "",
-		"url": "https://i.imgur.com/6I2qVwt.jpg",
-		"thumbnail": "https://i.imgur.com/6I2qVwth.jpg",
-		"collections": "Black, Aesthetic"
 	},
 	{
 		"name": "Yellow Maze",
@@ -2570,20 +2570,21 @@
 		"name": "Pastel 3",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/Qued2vP.png",
-		"thumbnail": "https://i.imgur.com/Qued2vPh.png",
+		"thumbnail": "https://i.imgur.com/Qued2vPh.jpg",
 		"collections": "Pastel, Aesthetic"
 	},
 	{
 		"name": "Avengers",
 		"author": "",
 		"url": "https://64.media.tumblr.com/051fa4b896350c879b685f92ff920ea9/tumblr_p3hbk4ue4h1uamz4jo6_1280.png",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://64.media.tumblr.com/051fa4b896350c879b685f92ff920ea9/tumblr_p3hbk4ue4h1uamz4jo6_1280.png",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Abstract 2",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/Floating-3-1.png",
-		"thumbnail": "https://i.ibb.co/DbfZgFS/Floating-3-1.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/Floating-3-1.png",
 		"collections": "Abstract"
 	},
 	{
@@ -2608,35 +2609,28 @@
 		"collections": "Anime"
 	},
 	{
-		"name": "Old Saggy wall",
+		"name": "Old Saggy Wall",
 		"author": "",
 		"url": "https://i.imgur.com/iyYI5OW.jpg",
 		"thumbnail": "https://i.imgur.com/iyYI5OWh.jpg",
 		"collections": "Texture"
 	},
 	{
-		"name": "White Continental",
+		"name": "White Continental GT",
 		"author": "Nanda perin",
 		"url": "https://i.imgur.com/cS54cPF.jpg",
-		"thumbnail": "https://i.imgur.com/cS54cPF.jpg",
+		"thumbnail": "https://i.imgur.com/cS54cPFh.jpg",
 		"collections": "Vehicle"
 	},
 	{
-		"name": "Comic Header 1",
-		"author": "",
-		"url": "https://fsa.zobj.net/crop.php?r=pBPBLimpvp8gILrWhY_SOe8zgLufNvUHcznDBOPruPl9xaATPd-ZzyXZWJc8dV9F7DibAenIUC0IpjWYqfUtPW7gAUS_PQTw0Qhj9OMDbYEU8jYFtgPAJrousfRUAyKMan8yKHIpSQbF-DKZWRheUW4GF4ggQOGahYdwfACJ-6a2CrhI_YSeOg311WJw06LCZvbTosLwErDQrXye",
-		"thumbnail": "",
-		"collections": "Marvel,People"
-	},
-	{
-		"name": "TTP of Continental",
+		"name": "Continental GT Top",
 		"author": "Deepak Surya S",
 		"url": "https://i.imgur.com/3ieeKHh.jpg",
-		"thumbnail": "https://i.imgur.com/3ieeKHh.jpg",
+		"thumbnail": "https://i.imgur.com/3ieeKHhh.jpg",
 		"collections": "Vehicle"
 	},
 	{
-		"name": "Astro in search of space",
+		"name": "Astronaut Searching Space",
 		"author": "",
 		"url": "https://i.imgur.com/wP56aGx.jpg",
 		"thumbnail": "https://i.imgur.com/wP56aGxh.jpg",
@@ -2646,31 +2640,31 @@
 		"name": "Captain America",
 		"author": "",
 		"url": "https://64.media.tumblr.com/75f2ca5bb016f7eb242fb9dc4f899ca3/tumblr_p3hbk4ue4h1uamz4jo3_1280.png",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://64.media.tumblr.com/75f2ca5bb016f7eb242fb9dc4f899ca3/tumblr_p3hbk4ue4h1uamz4jo3_1280.png",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Mini Avengers",
 		"author": "",
 		"url": "https://64.media.tumblr.com/bebe279591c8740b8c2fbb949cd7fc8b/tumblr_ohqk4cGDcR1uk58d3o3_1280.jpg",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://64.media.tumblr.com/bebe279591c8740b8c2fbb949cd7fc8b/tumblr_ohqk4cGDcR1uk58d3o3_1280.jpg",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Off Road",
 		"author": "",
 		"url": "https://i.imgur.com/YVpA5h5.jpg",
 		"thumbnail": "https://i.imgur.com/YVpA5h5h.jpg",
-		"collections": "Abstract, Aesthetic,Vehicle"
+		"collections": "Abstract, Aesthetic, Vehicle"
 	},
 	{
-		"name": "Solar system",
+		"name": "Solar System",
 		"author": "someone",
 		"url": "https://i.postimg.cc/XYhCgDzW/837258.png",
 		"thumbnail": "https://i.postimg.cc/XYhCgDzW/837258.png",
+		"collections": "Landscapes",
 		"dimensions": "1280x720",
-		"copyright": "Free (do whatever you want)",
-		"collections": "Landscapes"
+		"copyright": "Free (do whatever you want)"
 	},
 	{
 		"name": "Rounded Triangle",
@@ -2687,7 +2681,7 @@
 		"collections": "Backdrops"
 	},
 	{
-		"name": "3d Glass",
+		"name": "3D Glass",
 		"author": "",
 		"url": "https://i.imgur.com/6GU1oFc.jpg",
 		"thumbnail": "https://i.imgur.com/6GU1oFch.jpg",
@@ -2704,7 +2698,7 @@
 		"name": "Brush Stroke",
 		"author": "",
 		"url": "https://i.imgur.com/x7xwrTZ.jpg",
-		"thumbnail": "https://i.imgur.com/x7xwrTZ.jpg",
+		"thumbnail": "https://i.imgur.com/x7xwrTZh.jpg",
 		"collections": "Texture"
 	},
 	{
@@ -2722,7 +2716,7 @@
 		"collections": "Pastel, Aesthetic"
 	},
 	{
-		"name": "Black and White Striped Textile",
+		"name": "Striped Textile",
 		"author": "Adrien Olichon",
 		"url": "https://i.imgur.com/Pro0SW8.jpg",
 		"thumbnail": "https://i.imgur.com/Pro0SW8h.jpg",
@@ -2730,8 +2724,9 @@
 	},
 	{
 		"name": "Minimal 26",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1594214393832-65a891af84aa?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA1NA&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/bJ3vYtj/photo-1594214393832-65a891af84aa.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1594214393832-65a891af84aa?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA1NA&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
@@ -2749,7 +2744,7 @@
 		"collections": "Texture"
 	},
 	{
-		"name": "Shiv Temp",
+		"name": "Shiv Temple",
 		"author": "Jayesh Pathak",
 		"url": "https://i.imgur.com/QgfSDNe.jpg",
 		"thumbnail": "https://i.imgur.com/QgfSDNeh.jpg",
@@ -2757,8 +2752,9 @@
 	},
 	{
 		"name": "Minimal 21",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1504548840739-580b10ae7715?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY2ODQ&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/XXspFCK/photo-1504548840739-580b10ae7715.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1504548840739-580b10ae7715?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY2ODQ&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
@@ -2772,17 +2768,10 @@
 		"name": "Free Fall",
 		"author": "Icarius",
 		"url": "https://images.unsplash.com/photo-1642886292305-149f2c5984eb?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2160&q=80",
-		"thumbnail": "https://i.ibb.co/XCw4Dvb/photo-1642886292305-149f2c5984eb.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1642886292305-149f2c5984eb?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2160&q=80",
+		"collections": "3D Renders",
 		"dimensions": "4k",
-		"copyright": "Unknown",
-		"collections": "3D Renders"
-	},
-	{
-		"name": "Black Panther",
-		"author": "",
-		"url": "https://www.itl.cat/pngfile/big/1-17613_neon-avengers-parallax-wallpapers-for-iphone-8-marvel.jpg",
-		"thumbnail": "https://www.itl.cat/pngfile/big/1-17613_neon-avengers-parallax-wallpapers-for-iphone-8-marvel.jpg",
-		"collections": "Marvel,People"
+		"copyright": "Unknown"
 	},
 	{
 		"name": "Cross Chain",
@@ -2807,8 +2796,9 @@
 	},
 	{
 		"name": "Landscape 2",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGxhbmRzY2FwZXx8fHx8fDE2NTk2MjI1MDk&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/GRmsLWn/photo-1501785888041-af3ef285b470.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGxhbmRzY2FwZXx8fHx8fDE2NTk2MjI1MDk&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Landscapes"
 	},
 	{
@@ -2827,25 +2817,27 @@
 	},
 	{
 		"name": "Minimal 24",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1572072393749-3ca9c8ea0831?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA0NA&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/BnR7DzV/photo-1572072393749-3ca9c8ea0831.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1572072393749-3ca9c8ea0831?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA0NA&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
 		"name": "Minimal 20",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1649608118930-70b0a62cdf62?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY2Nzk&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/YQ6vgHs/photo-1649608118930-70b0a62cdf62.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1649608118930-70b0a62cdf62?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY2Nzk&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist, Black"
 	},
 	{
-		"name": "Nezuko Kamado",
+		"name": "Nezuko Kamado 2",
 		"author": "",
 		"url": "https://i.imgur.com/79EZdgP.jpg",
 		"thumbnail": "https://i.imgur.com/79EZdgPh.jpg",
 		"collections": "Anime"
 	},
 	{
-		"name": "Celing",
+		"name": "Ceiling",
 		"author": "",
 		"url": "https://i.imgur.com/dKzNDgv.jpg",
 		"thumbnail": "https://i.imgur.com/dKzNDgvh.jpg",
@@ -2855,18 +2847,18 @@
 		"name": "Zenitsu Agatsuma",
 		"author": "",
 		"url": "https://i.imgur.com/cabWusU.jpg",
-		"thumbnail": "https://i.imgur.com/cabWusUl.jpg",
+		"thumbnail": "https://i.imgur.com/cabWusUh.jpg",
 		"collections": "Anime"
 	},
 	{
-		"name": "Astro",
+		"name": "Astro 2",
 		"author": "",
 		"url": "https://i.imgur.com/1ihgOsZ.jpg",
-		"thumbnail": "https://i.imgur.com/1ihgOsZ.jpg",
+		"thumbnail": "https://i.imgur.com/1ihgOsZh.jpg",
 		"collections": "Backdrops"
 	},
 	{
-		"name": "Tall trees",
+		"name": "Tall Trees",
 		"author": "Wil Stewart",
 		"url": "https://i.imgur.com/8j4uTGP.jpg",
 		"thumbnail": "https://i.imgur.com/8j4uTGPh.jpg",
@@ -2881,8 +2873,9 @@
 	},
 	{
 		"name": "Minimal 6",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1466781783364-36c955e42a7f?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4800&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjIzNzI5&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
-		"thumbnail": "https://i.ibb.co/j9CBGtq/photo-1507525428034-b723cf961d3e.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1466781783364-36c955e42a7f?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4800&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjIzNzI5&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
 		"collections": "Minimalist"
 	},
 	{
@@ -2914,10 +2907,10 @@
 		"collections": "Quotes"
 	},
 	{
-		"name": "Mountain of clouds",
+		"name": "Mountain of Clouds",
 		"author": "",
 		"url": "https://i.imgur.com/tusPX1A.jpg",
-		"thumbnail": "https://i.imgur.com/tusPX1A.jpg",
+		"thumbnail": "https://i.imgur.com/tusPX1Ah.jpg",
 		"collections": "Skies"
 	},
 	{
@@ -2928,21 +2921,21 @@
 		"collections": "Aesthetic"
 	},
 	{
-		"name": "Gwagon Journey",
+		"name": "G-Wagon Journey",
 		"author": "",
 		"url": "https://i.imgur.com/b8AfE8i.jpg",
-		"thumbnail": "https://i.imgur.com/1xgoytTh.jpg",
+		"thumbnail": "https://i.imgur.com/b8AfE8ih.jpg",
 		"collections": "Vehicle"
 	},
 	{
-		"name": "Car-o-Whale",
+		"name": "Car Whale",
 		"author": "Alex Sh",
 		"url": "https://i.imgur.com/eg4mf1I.jpg",
 		"thumbnail": "https://i.imgur.com/eg4mf1Ih.jpg",
 		"collections": "3D Renders, Backdrops"
 	},
 	{
-		"name": "Blur-O",
+		"name": "Blur",
 		"author": "",
 		"url": "https://i.imgur.com/y07mIfW.jpg",
 		"thumbnail": "https://i.imgur.com/y07mIfWh.jpg",
@@ -2956,14 +2949,14 @@
 		"collections": "Pastel, Aesthetic"
 	},
 	{
-		"name": "I Love you 3000",
+		"name": "I Love You 3000",
 		"author": "",
 		"url": "https://64.media.tumblr.com/14e3a7a00b12d1b627bf7989afb18c23/tumblr_pr95kv8a0q1xpjiuvo2_1280.png",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://64.media.tumblr.com/14e3a7a00b12d1b627bf7989afb18c23/tumblr_pr95kv8a0q1xpjiuvo2_1280.png",
+		"collections": "Marvel, People"
 	},
 	{
-		"name": "Stay humble",
+		"name": "Stay Humble",
 		"author": "",
 		"url": "https://i.imgur.com/fV50IBY.jpg",
 		"thumbnail": "https://i.imgur.com/fV50IBYh.jpg",
@@ -2971,8 +2964,9 @@
 	},
 	{
 		"name": "Minimal 13",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjI2NDQy&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/NygX0xQ/photo-1528459801416-a9e53bbf4e17.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjI2NDQy&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
@@ -2983,25 +2977,25 @@
 		"collections": "Skies"
 	},
 	{
-		"name": "Uhhh",
+		"name": "Uhh",
 		"author": "",
 		"url": "https://i.imgur.com/OUGfXuz.png",
-		"thumbnail": "https://i.imgur.com/OUGfXuzh.png",
+		"thumbnail": "https://i.imgur.com/OUGfXuzh.jpg",
 		"collections": "Backdrops"
 	},
 	{
-		"name": "Face-O-GT",
+		"name": "Continental GT Front",
 		"author": "Rohan",
 		"url": "https://i.imgur.com/we9yeZq.jpg",
-		"thumbnail": "https://i.imgur.com/we9yeZq.jpg",
+		"thumbnail": "https://i.imgur.com/we9yeZqh.jpg",
 		"collections": "Vehicle"
 	},
 	{
-		"name": "Black space",
+		"name": "Black Space",
 		"author": "",
 		"url": "https://i.imgur.com/zVjKUBd.jpg",
-		"thumbnail": "https://i.imgur.com/zVjKUBd.jpg",
-		"collections": "Black,Backdrops"
+		"thumbnail": "https://i.imgur.com/zVjKUBdh.jpg",
+		"collections": "Black, Backdrops"
 	},
 	{
 		"name": "Car",
@@ -3018,14 +3012,14 @@
 		"collections": "3D Renders, Backdrops"
 	},
 	{
-		"name": "Light House",
+		"name": "Lighthouse",
 		"author": "Petr Slováček",
 		"url": "https://i.imgur.com/MECbVqP.jpg",
 		"thumbnail": "https://i.imgur.com/MECbVqPh.jpg",
 		"collections": "Beach"
 	},
 	{
-		"name": "Foot steps",
+		"name": "Foot Steps",
 		"author": "",
 		"url": "https://images.pexels.com/photos/3646206/pexels-photo-3646206.jpeg",
 		"thumbnail": "https://images.pexels.com/photos/3646206/pexels-photo-3646206.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
@@ -3035,7 +3029,7 @@
 		"name": "Spidey World",
 		"author": "",
 		"url": "https://lh3.googleusercontent.com/-Y4yrV9k9JO0/YkDLV9Mgd1I/AAAAAAAAAUI/zoFlu0lKTXoKv1sJqVcr191Ub05IsvX5ACNcBGAsYHQ/s1600/1648413518098451-8.png",
-		"thumbnail": "",
+		"thumbnail": "https://lh3.googleusercontent.com/-Y4yrV9k9JO0/YkDLV9Mgd1I/AAAAAAAAAUI/zoFlu0lKTXoKv1sJqVcr191Ub05IsvX5ACNcBGAsYHQ/s1600/1648413518098451-8.png",
 		"collections": "Aesthetic"
 	},
 	{
@@ -3049,15 +3043,16 @@
 		"name": "Pastel 4",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/nvUdmwq.png",
-		"thumbnail": "https://i.imgur.com/nvUdmwqh.png",
+		"thumbnail": "https://i.imgur.com/nvUdmwqh.jpg",
 		"collections": "Pastel, Aesthetic"
 	},
 	{
 		"name": "Minimal 42",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1560406146-78f8cb5e0fbe?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTM1&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/jbDYpCG/photo-1560406146-78f8cb5e0fbe.jpg",
-		"collections": "Featured,Minimalist"
+		"thumbnail": "https://images.unsplash.com/photo-1560406146-78f8cb5e0fbe?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTM1&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist",
+		"dimensions": "1440x3120"
 	},
 	{
 		"name": "Step by Step",
@@ -3068,8 +3063,9 @@
 	},
 	{
 		"name": "Minimal 7",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1520262494112-9fe481d36ec3?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjI2NDQ1&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/TMLDv8J/photo-1520262494112-9fe481d36ec3.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1520262494112-9fe481d36ec3?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjI2NDQ1&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
@@ -3094,28 +3090,28 @@
 		"collections": "Landscapes"
 	},
 	{
-		"name": "Caution cone in the head 2.0",
+		"name": "Cone Head",
 		"author": "",
 		"url": "https://i.imgur.com/YvTJPNh.png",
-		"thumbnail": "https://i.imgur.com/YvTJPNh.png",
+		"thumbnail": "https://i.imgur.com/YvTJPNhh.jpg",
 		"collections": "Aesthetic"
 	},
 	{
 		"name": "One More",
 		"author": "",
 		"url": "https://i.pinimg.com/originals/84/28/33/8428334151d87ce4d262203ff5dd77a5.jpg",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://i.pinimg.com/originals/84/28/33/8428334151d87ce4d262203ff5dd77a5.jpg",
+		"collections": "Marvel, People"
 	},
 	{
-		"name": "Fluido Cube",
+		"name": "Fluid Cube",
 		"author": "Oscar Mackey",
 		"url": "https://i.imgur.com/KwDwxjE.jpg",
 		"thumbnail": "https://i.imgur.com/KwDwxjEh.jpg",
 		"collections": "3D Renders, Backdrops, Black"
 	},
 	{
-		"name": "V pattern",
+		"name": "V Pattern",
 		"author": "Renato Ramos Puma",
 		"url": "https://i.imgur.com/roVShvr.jpg",
 		"thumbnail": "https://i.imgur.com/roVShvrh.jpg",
@@ -3129,7 +3125,7 @@
 		"collections": "Pastel, Aesthetic"
 	},
 	{
-		"name": "White maze",
+		"name": "White Maze",
 		"author": "Arthur Mazi",
 		"url": "https://i.imgur.com/nqQU2DW.jpg",
 		"thumbnail": "https://i.imgur.com/nqQU2DWh.jpg",
@@ -3144,8 +3140,9 @@
 	},
 	{
 		"name": "Abstract 22",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/5.png",
-		"thumbnail": "https://i.ibb.co/yYL6Hpd/5.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/5.png",
 		"collections": "Abstract"
 	},
 	{
@@ -3156,7 +3153,7 @@
 		"collections": "Nature"
 	},
 	{
-		"name": "Silhouette of car with Astro View",
+		"name": "Silhouette of Car with Astro View",
 		"author": "",
 		"url": "https://i.imgur.com/qYGbDuw.jpg",
 		"thumbnail": "https://i.imgur.com/qYGbDuwh.jpg",
@@ -3170,11 +3167,11 @@
 		"collections": "Aesthetic"
 	},
 	{
-		"name": "Spidey",
+		"name": "Spidey 2",
 		"author": "",
 		"url": "https://64.media.tumblr.com/789d7a0b786c6543424d23da7b45f3ad/tumblr_p3hbk4ue4h1uamz4jo4_1280.png",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://64.media.tumblr.com/789d7a0b786c6543424d23da7b45f3ad/tumblr_p3hbk4ue4h1uamz4jo4_1280.png",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Holes",
@@ -3192,37 +3189,40 @@
 	},
 	{
 		"name": "Abstract 3",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/Floating-4.png",
-		"thumbnail": "https://i.ibb.co/VpC2jGV/Floating-4.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/Floating-4.png",
 		"collections": "Abstract"
 	},
 	{
 		"name": "Minimal 35",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1493723843671-1d655e66ac1c?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTQw&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/VQ7nrkR/photo-1493723843671-1d655e66ac1c.jpg",
-		"collections": "Featured,Minimalist"
+		"thumbnail": "https://images.unsplash.com/photo-1493723843671-1d655e66ac1c?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTQw&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist",
+		"dimensions": "1440x3120"
 	},
 	{
-		"name": "Abstract colour design",
+		"name": "Abstract Colour Design",
 		"author": "",
 		"url": "https://i.imgur.com/RsuyhJ2.jpg",
 		"thumbnail": "https://i.imgur.com/RsuyhJ2h.jpg",
 		"collections": "Abstract"
 	},
 	{
-		"name": "Eiffel Close up",
+		"name": "Eiffel Close Up",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1542033042563-62f6c93287b1?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4680&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1vbnVtZW50c3x8fHx8fDE2NTk4MDM1NDI&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/QKfrydx/photo-1542033042563-62f6c93287b1.jpg",
-		"collections": "Monuments"
+		"thumbnail": "https://images.unsplash.com/photo-1542033042563-62f6c93287b1?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=4680&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1vbnVtZW50c3x8fHx8fDE2NTk4MDM1NDI&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=2160",
+		"collections": "Monuments",
+		"dimensions": "1440x3120"
 	},
 	{
 		"name": "Endgame Screenprint",
 		"author": "",
 		"url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/9946d787699405.5dc07056caea3.png",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/9946d787699405.5dc07056caea3.png",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Bike with Graffiti",
@@ -3232,7 +3232,7 @@
 		"collections": "Vehicle"
 	},
 	{
-		"name": "Glowing Skel",
+		"name": "Glowing Skeleton",
 		"author": "Shrinath",
 		"url": "https://i.imgur.com/YbXHjwF.jpg",
 		"thumbnail": "https://i.imgur.com/YbXHjwFh.jpg",
@@ -3242,13 +3242,14 @@
 		"name": "Hulk",
 		"author": "",
 		"url": "https://64.media.tumblr.com/262391f64f807ae334edcde0cea835c0/tumblr_p3hbk4ue4h1uamz4jo5_1280.png",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://64.media.tumblr.com/262391f64f807ae334edcde0cea835c0/tumblr_p3hbk4ue4h1uamz4jo5_1280.png",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Minimal 3",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1572557798994-41431698dc8d?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjIzNDI2&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/qkGbq5t/photo-1572557798994-41431698dc8d.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1572557798994-41431698dc8d?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjIzNDI2&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
@@ -3262,24 +3263,25 @@
 		"name": "Pastel Rabbit",
 		"author": "",
 		"url": "https://lh3.googleusercontent.com/-QrWdJSTIAn8/YkDLG5t8XMI/AAAAAAAAATc/vhIh9bOCRnM_qBbtsJkYJAMPulGC3tJ-QCNcBGAsYHQ/s1600/1648413460980604-17.png",
-		"thumbnail": "",
-		"collections": "Aesthetic"
+		"thumbnail": "https://lh3.googleusercontent.com/-QrWdJSTIAn8/YkDLG5t8XMI/AAAAAAAAATc/vhIh9bOCRnM_qBbtsJkYJAMPulGC3tJ-QCNcBGAsYHQ/s1600/1648413460980604-17.png",
+		"collections": "Pastel, Aesthetic"
 	},
 	{
 		"name": "Abstract 18",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/14.png",
-		"thumbnail": "https://i.ibb.co/3F5L4Jw/14.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/14.png",
 		"collections": "Abstract"
 	},
 	{
-		"name": "Gojosatoru",
+		"name": "Satoru Gojo",
 		"author": "zuan",
 		"url": "https://i.imgur.com/YXH8pWx.jpg",
 		"thumbnail": "https://i.imgur.com/YXH8pWxh.jpg",
 		"collections": "Anime"
 	},
 	{
-		"name": "Space cutie",
+		"name": "Space Cutie",
 		"author": "",
 		"url": "https://pbs.twimg.com/media/DgdOe9iV4AAQ7XU?format=jpg&name=large",
 		"thumbnail": "https://pbs.twimg.com/media/DgdOe9iV4AAQ7XU?format=jpg&name=large",
@@ -3301,8 +3303,9 @@
 	},
 	{
 		"name": "Abstract 11",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/PiecesOfG-6.jpg",
-		"thumbnail": "https://i.ibb.co/LJFsFzW/Pieces-Of-G-6.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/PiecesOfG-6.jpg",
 		"collections": "Abstract"
 	},
 	{
@@ -3313,7 +3316,7 @@
 		"collections": "Pastel, Aesthetic"
 	},
 	{
-		"name": "Zenitsu Agatsuma",
+		"name": "Zenitsu Agatsuma 2",
 		"author": "",
 		"url": "https://i.imgur.com/PlIXmQk.jpg",
 		"thumbnail": "https://i.imgur.com/PlIXmQkh.jpg",
@@ -3327,7 +3330,7 @@
 		"collections": "Pastel, Aesthetic"
 	},
 	{
-		"name": "Yellow, Black and Purple Colored Papers",
+		"name": "Colored Papers",
 		"author": "Anni Roenkae",
 		"url": "https://i.imgur.com/YZPqyFa.jpg",
 		"thumbnail": "https://i.imgur.com/YZPqyFah.jpg",
@@ -3337,11 +3340,11 @@
 		"name": "Space Buddies",
 		"author": "",
 		"url": "https://lh3.googleusercontent.com/-QzlP_CZRyFI/YkDLPGUw1YI/AAAAAAAAAT0/Q6fFGhJ0m3QzCQDHXnS7HUNIgL50bsoXwCNcBGAsYHQ/s1600/1648413495381255-11.png",
-		"thumbnail": "",
+		"thumbnail": "https://lh3.googleusercontent.com/-QzlP_CZRyFI/YkDLPGUw1YI/AAAAAAAAAT0/Q6fFGhJ0m3QzCQDHXnS7HUNIgL50bsoXwCNcBGAsYHQ/s1600/1648413495381255-11.png",
 		"collections": "Aesthetic"
 	},
 	{
-		"name": "Austronaut",
+		"name": "Astronaut",
 		"author": "",
 		"url": "https://i.imgur.com/PuJJ4TH.jpg",
 		"thumbnail": "https://i.imgur.com/PuJJ4THh.jpg",
@@ -3359,14 +3362,14 @@
 		"author": "",
 		"url": "https://i.imgur.com/gcPDR5C.jpg",
 		"thumbnail": "https://i.imgur.com/gcPDR5Ch.jpg",
-		"collections": "Marvel,People"
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Pastel 31",
 		"author": "",
 		"url": "https://i.imgur.com/YOzz0e1.jpg",
 		"thumbnail": "https://i.imgur.com/YOzz0e1h.jpg",
-		"collections": "Aesthetic"
+		"collections": "Pastel, Aesthetic"
 	},
 	{
 		"name": "Blue Mountain",
@@ -3376,7 +3379,7 @@
 		"collections": "Minimalist"
 	},
 	{
-		"name": "Gwagon",
+		"name": "G-Wagon",
 		"author": "",
 		"url": "https://i.imgur.com/SLEwQoc.jpg",
 		"thumbnail": "https://i.imgur.com/SLEwQoch.jpg",
@@ -3384,30 +3387,24 @@
 	},
 	{
 		"name": "Minimal 16",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1487147264018-f937fba0c817?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY2OTk&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/h2DxxJC/photo-1487147264018-f937fba0c817.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1487147264018-f937fba0c817?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY2OTk&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
 		"name": "Hazy Window",
 		"author": "",
 		"url": "https://i.imgur.com/DJqTZVA.jpg",
-		"thumbnail": "https://i.imgur.com/DJqTZVA.jpg",
+		"thumbnail": "https://i.imgur.com/DJqTZVAh.jpg",
 		"collections": "Texture"
 	},
 	{
 		"name": "Ghost",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/e6dJzzq.png",
-		"thumbnail": "https://i.imgur.com/e6dJzzqh.png",
+		"thumbnail": "https://i.imgur.com/e6dJzzqh.jpg",
 		"collections": "Backdrops, Aesthetic, Black"
-	},
-	{
-		"name": "Deadpool",
-		"author": "",
-		"url": "https://www.teahub.io/photos/full/354-3540128_deadpool-wallpaper-face.jpg",
-		"thumbnail": "https://www.teahub.io/photos/full/354-3540128_deadpool-wallpaper-face.jpg",
-		"collections": "Marvel,People"
 	},
 	{
 		"name": "Random Shapes",
@@ -3417,7 +3414,7 @@
 		"collections": "Backdrops"
 	},
 	{
-		"name": "Caution cone in the head",
+		"name": "Cone Head 2",
 		"author": "",
 		"url": "https://i.imgur.com/1VAG7dm.jpg",
 		"thumbnail": "https://i.imgur.com/1VAG7dmh.jpg",
@@ -3453,21 +3450,23 @@
 	},
 	{
 		"name": "Minimal 17",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY2NDM&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/J5KQRwV/photo-1457369804613-52c61a468e7d.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY2NDM&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
 		"name": "Abstract 25",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/8.png",
-		"thumbnail": "https://i.ibb.co/6YgR3FD/8.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Pixel-6-art/8.png",
 		"collections": "Abstract"
 	},
 	{
-		"name": "Nagato",
+		"name": "Nagato 2",
 		"author": "",
 		"url": "https://i.imgur.com/P9LNGLA.jpg",
-		"thumbnail": "https://i.imgur.com/P9LNGLAl.jpg",
+		"thumbnail": "https://i.imgur.com/P9LNGLAh.jpg",
 		"collections": "Anime"
 	},
 	{
@@ -3478,7 +3477,7 @@
 		"collections": "Beach, Landscapes"
 	},
 	{
-		"name": "3d vase",
+		"name": "3D Vase",
 		"author": "",
 		"url": "https://i.imgur.com/U1TOeqQ.jpg",
 		"thumbnail": "https://i.imgur.com/U1TOeqQh.jpg",
@@ -3486,20 +3485,21 @@
 	},
 	{
 		"name": "Minimal 37",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1497005367839-6e852de72767?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTQ2&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/M5cMLXF/photo-1497005367839-6e852de72767.jpg",
-		"collections": "Featured,Minimalist"
+		"thumbnail": "https://images.unsplash.com/photo-1497005367839-6e852de72767?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTQ2&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist",
+		"dimensions": "1440x3120"
 	},
 	{
-		"name": "FLoating Car",
+		"name": "Floating Car",
 		"author": "Alex Sh",
 		"url": "https://i.imgur.com/UpjZHCY.jpg",
 		"thumbnail": "https://i.imgur.com/UpjZHCYh.jpg",
 		"collections": "3D Renders, Backdrops"
 	},
 	{
-		"name": "Demonslayer",
+		"name": "Demon Slayer",
 		"author": "flyar9art",
 		"url": "https://i.imgur.com/1mEuIGJ.jpg",
 		"thumbnail": "https://i.imgur.com/1mEuIGJh.jpg",
@@ -3537,7 +3537,7 @@
 		"name": "Pastel 2",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/AtkZxf3.png",
-		"thumbnail": "https://i.imgur.com/AtkZxf3h.png",
+		"thumbnail": "https://i.imgur.com/AtkZxf3h.jpg",
 		"collections": "Pastel, Aesthetic"
 	},
 	{
@@ -3549,16 +3549,17 @@
 	},
 	{
 		"name": "Minimal 11",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1497604401993-f2e922e5cb0a?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjI2NDUx&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/vdZxshG/photo-1497604401993-f2e922e5cb0a.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1497604401993-f2e922e5cb0a?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjI2NDUx&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
 		"name": "Thanos",
 		"author": "",
 		"url": "https://img-9gag-fun.9cache.com/photo/a1QA1KY_700bwp.webp",
-		"thumbnail": "",
-		"collections": "Marvel,People"
+		"thumbnail": "https://img-9gag-fun.9cache.com/photo/a1QA1KY_700bwp.webp",
+		"collections": "Marvel, People"
 	},
 	{
 		"name": "Astronaut with Umbrella",
@@ -3568,18 +3569,12 @@
 		"collections": "3D Renders, Backdrops"
 	},
 	{
-		"name": "Fuck you",
-		"author": "",
-		"url": "https://i.pinimg.com/originals/9a/92/71/9a9271c9fcc8f012323ed52474229596.jpg",
-		"thumbnail": "",
-		"collections": "Marvel,People"
-	},
-	{
 		"name": "Minimal 32",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1493552152660-f915ab47ae9d?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTM4&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
-		"dimensions": "1440x3120",
-		"thumbnail": "https://i.ibb.co/MBhVdRR/photo-1493552152660-f915ab47ae9d.jpg",
-		"collections": "Featured,Minimalist"
+		"thumbnail": "https://images.unsplash.com/photo-1493552152660-f915ab47ae9d?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=3120&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLE1pbmltYWxpc218fHx8fHwxNjU5NzAwOTM4&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1440",
+		"collections": "Featured, Minimalist",
+		"dimensions": "1440x3120"
 	},
 	{
 		"name": "Flower",
@@ -3592,11 +3587,11 @@
 		"name": "Pastel 6",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/J3db2HI.png",
-		"thumbnail": "https://i.imgur.com/J3db2HIh.png",
+		"thumbnail": "https://i.imgur.com/J3db2HIh.jpg",
 		"collections": "Pastel, Aesthetic"
 	},
 	{
-		"name": "fondo de pantalla flores",
+		"name": "Flowers",
 		"author": "",
 		"url": "https://i.imgur.com/YBhxXzs.jpg",
 		"thumbnail": "https://i.imgur.com/YBhxXzsh.jpg",
@@ -3618,8 +3613,9 @@
 	},
 	{
 		"name": "Minimal 30",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1550353185-761a5da3ee96?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA4OA&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/G7phBGQ/photo-1550353185-761a5da3ee96.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1550353185-761a5da3ee96?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGJsYWNrfHx8fHx8MTY1OTYyOTA4OA&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
@@ -3630,7 +3626,7 @@
 		"collections": "Minimalist"
 	},
 	{
-		"name": "Monochrome Photo Of Dark Hallway",
+		"name": "Dark Hallway",
 		"author": "Adrien Olichon",
 		"url": "https://images.pexels.com/photos/2823459/pexels-photo-2823459.jpeg",
 		"thumbnail": "https://i.imgur.com/7YJ2Y2wh.jpg",
@@ -3638,12 +3634,13 @@
 	},
 	{
 		"name": "Abstract 9",
+		"author": "",
 		"url": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/PiecesOfG-4.jpg",
-		"thumbnail": "https://i.ibb.co/64QJMFR/Pieces-Of-G-4.jpg",
+		"thumbnail": "https://raw.githubusercontent.com/wacko1805/google-pixel-wallpapers-images/main/Motif/PiecesOfG-4.jpg",
 		"collections": "Abstract"
 	},
 	{
-		"name": "Continental GT",
+		"name": "Continental GT 2",
 		"author": "",
 		"url": "https://i.imgur.com/JuDrPkm.jpg",
 		"thumbnail": "https://i.imgur.com/JuDrPkmh.jpg",
@@ -3664,7 +3661,7 @@
 		"collections": "Pastel, Aesthetic"
 	},
 	{
-		"name": "Yellow Toned sky",
+		"name": "Yellow Toned Sky",
 		"author": "Cash Macanaya",
 		"url": "https://i.imgur.com/nR51uni.jpg",
 		"thumbnail": "https://i.imgur.com/nR51unih.jpg",
@@ -3674,30 +3671,32 @@
 		"name": "Manga",
 		"author": "Suraj Shankhpal",
 		"url": "https://i.imgur.com/E4TzULE.png",
-		"thumbnail": "https://i.imgur.com/E4TzULEh.png",
+		"thumbnail": "https://i.imgur.com/E4TzULEh.jpg",
 		"collections": "Aesthetic, Backdrops"
 	},
 	{
-		"name": "Landscape 8",
+		"name": "Landscape 9",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1476673160081-cf065607f449?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGxhbmRzY2FwZXx8fHx8fDE2NTk2MjMxODM&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/Vpwr5nk/photo-1476673160081-cf065607f449.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1476673160081-cf065607f449?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLGxhbmRzY2FwZXx8fHx8fDE2NTk2MjMxODM&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Landscapes"
 	},
 	{
 		"name": "Minimal 19",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1521515428649-7f27b37d88f1?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY2NzI&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/WnVVQj9/photo-1521515428649-7f27b37d88f1.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1521515428649-7f27b37d88f1?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWxpc3RpY3x8fHx8fDE2NTk2MjY2NzI&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
-		"name": "Sponge Bob",
+		"name": "SpongeBob 2",
 		"author": "",
 		"url": "https://lh3.googleusercontent.com/-f1n9so1eHMY/YkDLTirmj4I/AAAAAAAAAUE/pzD1HUqBCPI4EfIhMEwPoR-_8k1r4RMrgCNcBGAsYHQ/s1600/1648413508665150-9.png",
-		"thumbnail": "",
+		"thumbnail": "https://lh3.googleusercontent.com/-f1n9so1eHMY/YkDLTirmj4I/AAAAAAAAAUE/pzD1HUqBCPI4EfIhMEwPoR-_8k1r4RMrgCNcBGAsYHQ/s1600/1648413508665150-9.png",
 		"collections": "Aesthetic"
 	},
 	{
-		"name": "Zenitsu ThunderForm",
+		"name": "Zenitsu Thunder Breathing",
 		"author": "",
 		"url": "https://i.imgur.com/4GXx4en.jpg",
 		"thumbnail": "https://i.imgur.com/4GXx4enh.jpg",
@@ -3711,14 +3710,14 @@
 		"collections": "Nature"
 	},
 	{
-		"name": "Right to live",
+		"name": "Right to Live",
 		"author": "",
 		"url": "https://i.imgur.com/6f95het.jpg",
 		"thumbnail": "https://i.imgur.com/6f95heth.jpg",
 		"collections": "Quotes"
 	},
 	{
-		"name": "Top of mount view",
+		"name": "Mountain Top View",
 		"author": "Jayesh Pathak",
 		"url": "https://i.imgur.com/a8UWWXW.jpg",
 		"thumbnail": "https://i.imgur.com/a8UWWXWh.jpg",
@@ -3739,7 +3738,7 @@
 		"collections": "Vehicle"
 	},
 	{
-		"name": "Turtle and volkswagen type 2 in depth",
+		"name": "Turtle and Volkswagen Type 2",
 		"author": "Brittney Weng",
 		"url": "https://i.imgur.com/hZLKc8Q.jpg",
 		"thumbnail": "https://i.imgur.com/hZLKc8Qh.jpg",
@@ -3747,18 +3746,20 @@
 	},
 	{
 		"name": "Landscape 7",
+		"author": "",
 		"url": "https://i.imgur.com/z51qoYj.jpg",
 		"thumbnail": "https://i.imgur.com/z51qoYjh.jpg",
 		"collections": "Landscapes"
 	},
 	{
 		"name": "Minimal 4",
+		"author": "",
 		"url": "https://images.unsplash.com/photo-1496307653780-42ee777d4833?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjIzNDMw&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
-		"thumbnail": "https://i.ibb.co/SVdLC2V/photo-1496307653780-42ee777d4833.jpg",
+		"thumbnail": "https://images.unsplash.com/photo-1496307653780-42ee777d4833?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=2340&ixid=MnwxfDB8MXxyYW5kb218MHx8d2FsbHBhcGVyLG1pbmltYWx8fHx8fHwxNjU5NjIzNDMw&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080",
 		"collections": "Minimalist"
 	},
 	{
-		"name": "Gwagon Expedition",
+		"name": "G-Wagon Expedition",
 		"author": "",
 		"url": "https://i.imgur.com/1xgoytT.jpg",
 		"thumbnail": "https://i.imgur.com/1xgoytTh.jpg",
@@ -3772,28 +3773,21 @@
 		"collections": "Black, Aesthetic"
 	},
 	{
-		"name": "Pikka",
+		"name": "Pikka 2",
 		"author": "",
 		"url": "https://i.imgur.com/CqKaki4.jpg",
 		"thumbnail": "https://i.imgur.com/CqKaki4h.jpg",
 		"collections": "Backdrops"
 	},
 	{
-		"name": "Palm Skies",
-		"author": "",
-		"url": "https://i.imgur.com/VGrjN8E.jpg",
-		"thumbnail": "https://i.imgur.com/VGrjN8Eh.jpg",
-		"collections": "Skies"
-	},
-	{
-		"name": "Skull",
+		"name": "Skull 2",
 		"author": "Pramod Tiwari",
 		"url": "https://i.imgur.com/HzRb1z0.jpg",
 		"thumbnail": "https://i.imgur.com/HzRb1z0h.jpg",
 		"collections": "3D Renders"
 	},
 	{
-		"name": "Peacock blue sky",
+		"name": "Peacock Blue Sky",
 		"author": "",
 		"url": "https://i.imgur.com/UKXtcmi.jpg",
 		"thumbnail": "https://i.imgur.com/UKXtcmih.jpg",
